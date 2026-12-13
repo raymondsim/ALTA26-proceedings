@@ -402,13 +402,14 @@
   \BLOCK{endfor}
 \end{itemize}
 
+\BLOCK{set short_papers = archival_papers | selectattr("attributes.paper_type", "equalto", "short") | list}
+\BLOCK{if short_papers}
 \begin{itemize}[leftmargin=*,label={}]
-  \BLOCK{for paper in archival_papers}
-      \BLOCK{if paper.attributes.paper_type is equalto("short")}
+  \BLOCK{for paper in short_papers}
      \item \hyperlink{page.\VAR{paper.start_page}}{\emph{\VAR{paper.title}}}\\ \hspace*{2em} \VAR{join_names(", ", paper.authors, " and ")}\dotfill \hyperlink{page.\VAR{paper.start_page}}{\VAR{paper.start_page}}
-       \BLOCK{endif}
   \BLOCK{endfor}
 \end{itemize}
+\BLOCK{endif}
 
 {\textbf{Shared Task (Not Peer Reviewed)}}
 \begin{itemize}[leftmargin=*,label={}]

@@ -1,660 +1,1085 @@
-- abstract: Recent trends in NLP aim to improve reasoning capabilities in Large Language
-    Models (LLMs), with key focus on generalization and robustness to variations in
-    tasks. Counterfactual task variants introduce minimal but semantically meaningful
-    changes to otherwise valid first-order logic (FOL) problem instances altering
-    a single predicate or swapping roles of constants to probe whether a reasoning
-    system can maintain logical consistency under perturbation. Previous studies showed
-    that LLMs becomes brittle on counterfactual variations, suggesting that they often
-    rely on spurious surface patterns to generate responses. In this work, we explore
-    if a neurosymbolic (NS) approach that integrates an LLM and a symbolic logical
-    solver could mitigate this problem. Experiments across LLMs of varying sizes show
-    that NS methods are more robust but perform worse overall that purely neural methods.
-    We then propose NSCoT that combines an NS method and Chain-of-Thought (CoT) prompting
-    and demonstrate that while it improves performance, NSCoT still lags behind standard
-    CoT. Our analysis opens research directions for future work.
+- abstract: "Large Language Models (LLMs) offer new potential for translation tasks\
+    \ but often experience performance degradation when handling low-resource languages.\
+    \ To address this limitation, we propose an approach for fine-tuning LLMs on a\
+    \ low-resource language, Kupang Malay. Our approach involves designing a set of\
+    \ instructions by leveraging explicit lexical and semantic features from a bilingual\
+    \ dictionary, and introducing Continual Instruction Tuning (CIT), a training paradigm\
+    \ that enables iterative instruction-based training. Experimental results demonstrate\
+    \ that our model, named $\\texttt{Lius}$, yields notable improvements over standard\
+    \ instruction-tuned models by outperforming 4\u20136 points, and surpassing both\
+    \ Neural Machine Translation (NMT) and Multilingual LLM models by 10\u201313 points\
+    \ on several evaluation metrics. These findings highlight the potential of our\
+    \ approach to mitigate the reliance on large-scale parallel data in low resource\
+    \ language translation."
   attributes:
     paper_type: long
     presentation_type: oral
     submitted_area: Research
   authors:
-  - first_name: Hannah
-    last_name: Bansal
-  - first_name: Kemal
-    last_name: Kurniawan
-  - first_name: Lea
-    last_name: Frermann
-  end_page: 12
+  - first_name: Joanito
+    last_name: Lopo
+    middle_name: Agili
+  - first_name: Yunita
+    last_name: Sari
+  - first_name: Guntur
+    last_name: Herwanto
+    middle_name: Budi
+  end_page: 19
   file: 1.pdf
   id: 1
-  num_pages: 12
+  num_pages: 19
   start_page: 1
-  title: Robustness of Neurosymbolic Reasoners on First-Order Logic Problems
-- abstract: Sarcasm is a challenge to sentiment analysis because of the incongruity
-    between stated and implied sentiment. The challenge is exacerbated when the implication
-    may be relevant to a specific country or geographical region. Pragmatic metacognitive
-    prompting (PMP) is a cognition-inspired technique that has been used for pragmatic
-    reasoning. In this paper, we harness PMP for explainable sarcasm detection for
-    Australian and Indian English, alongside a benchmark dataset for standard English.
-    We manually add sarcasm explanations to an existing sarcasm-labeled dataset for
-    Australian and Indian English called BESSTIE, and compare the performance for
-    explainable sarcasm detection for them with FLUTE, a standard English dataset
-    containing sarcasm explanations. Our approach utilising PMP when evaluated on
-    two open-weight LLMs (GEMMA and LLAMA) achieves statistically significant performance
-    improvement across all tasks and datasets when compared with four alternative
-    prompting strategies. We also find that alternative techniques such as agentic
-    prompting mitigate context-related failures by enabling external knowledge retrieval.
-    The focused contribution of our work is utilising PMP in generating sarcasm explanations
-    for varieties of English.
+  title: 'Lius: Translation Model Based Instructional Linguistic Using Continual Instruction
+    Tuning In Kupang Malay'
+- abstract: 'Resume screeners must infer job-relevant competence from resumes whose
+
+    presentation can vary substantially in wording, structure, stylistic polish,
+
+    and document extraction quality. Ideally, such surface variation should not
+
+    change decisions when the underlying qualification evidence is unchanged.
+
+    We introduce a controlled audit of this property, constructing
+
+    occupation-grounded candidate profiles at controlled competence levels and
+
+    rendering each profile into multiple resume presentations. A deterministic
+
+    validation gate excludes variants that alter the underlying evidence before
+
+    scoring. Across six open instruction-tuned LLM conditions, we find a clear
+
+    disconnect between screening validity and presentation stability.
+
+    Llama-3.1-8B with its native chat template achieves the strongest validity
+
+    ($0.781$) yet reverses $29.6\%$ of matched pairwise decisions under
+
+    competence-preserving presentation changes; Mistral-7B-v0.3 reaches validity
+
+    $0.644$ with a $41.4\%$ flip rate. Native chat formatting improves validity
+
+    for several chat-tuned models but does not remove this instability. These
+
+    results show that resume-screening evaluations should assess not only whether
+
+    a system identifies stronger candidates, but also whether those decisions
+
+    remain stable when the same competence evidence is presented differently.'
+  attributes:
+    paper_type: short
+    presentation_type: poster
+    submitted_area: Research
+  authors:
+  - first_name: Qiangju
+    last_name: Chen
+  - first_name: Yang
+    last_name: Xiao
+  end_page: 25
+  file: 2.pdf
+  id: 2
+  num_pages: 6
+  start_page: 20
+  title: Competence-Preserving Resume Perturbations Expose Presentation Sensitivity
+    in LLM Screening
+- abstract: "De-identified r\xE9sum\xE9 screening assumes that redacting explicit\
+    \ fields prevents ethnocultural inference; however, recent audits attribute residual\
+    \ leakage to declared languages. We investigate whether eliminating language fields\
+    \ resolves this leakage across nine open-weight models and 620 counterfactual\
+    \ r\xE9sum\xE9s. By holding language attributes strictly identical, we isolate\
+    \ unstructured prose across five ethnocultural conditions and three cue-salience\
+    \ tiers. Target-group recovery averages 0.757 overall and saturates at 1.000 under\
+    \ high salience, demonstrating that non-language prose sustains demographic inference.\
+    \ Crucially, models diverge only under faint cues (0.086\u20130.690), establishing\
+    \ salience as an essential evaluation axis. Furthermore, pairwise LLM-as-a-judge\
+    \ outcomes are highly sensitive to evaluation design: forbidding ties yields an\
+    \ apparent selection-rate ratio of 0.39 alongside strong position and content\
+    \ effects, whereas permitting ties produces near-universal ties for most models\
+    \ ($\\ge94\\%$). Downstream scoring shows only very small between-condition differences,\
+    \ highlighting the need to distinguish demographic signals recoverable from r\xE9\
+    sum\xE9 content from effects introduced by the evaluation protocol."
+  attributes:
+    paper_type: short
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Qiangju
+    last_name: Chen
+  - first_name: Yang
+    last_name: Xiao
+  end_page: 30
+  file: 3.pdf
+  id: 3
+  num_pages: 5
+  start_page: 26
+  title: "Beyond the Name: Demographic Leakage in De-Identified R\xE9sum\xE9s and\
+    \ Evaluation Artifacts in LLM Bias Audits"
+- abstract: 'Current agentic workflows often suffer from knowledge silos, where insights
+    are localized to specific task-environment pairs and lost during transitions,
+    leading to inefficient learning. In this paper, we propose Cross-task Cross-environment
+    Knowledge Adaptation (CKA), a framework designed to bridge this gap. CKA selectively
+    stores high-quality causal hypotheses and employs a trio-mechanism for retrieval:
+    leveraging same-task memory, task-similar knowledge, and high-performing cross-environment
+    insights. To optimize the learning process, we introduce a curriculum learning
+    approach that reorders task exposure based on knowledge quality to guide the agent
+    from easier to more challenging environments. Our experiments on ScienceWorld
+    and ALFWorld demonstrate that CKA effectively fosters mutual reinforcement across
+    diverse environments, leading to substantial improvements in both success rates
+    and overall performance.'
   attributes:
     paper_type: long
     presentation_type: oral
     submitted_area: Research
   authors:
-  - first_name: Ishmanbir
+  - first_name: Dongwon
+    last_name: Ryu
+    middle_name: Kelvin
+  - first_name: Gholamreza
+    last_name: Haffari
+  - first_name: Meng
+    last_name: Fang
+  - first_name: Ehsan
+    last_name: Shareghi
+  end_page: 46
+  file: 4.pdf
+  id: 4
+  num_pages: 16
+  start_page: 31
+  title: Cross-task Cross-environment Knowledge Adaptation for Language Agents
+- abstract: We evaluate five large language models -- three general-purpose multilingual
+    models (GPT-4o mini, Qwen-2.5-7B-Instruct, LLaMA-3.1-8B-Instruct) and two Arabic-native/Arabic-first
+    models (Jais-2-8B-Chat, ALLaM-7B-Instruct-preview) -- on Arabic logical reasoning
+    using five prompting strategies. While all three multilingual models reach near-ceiling
+    accuracy (95.6--100\%) on a standard Arabic reasoning benchmark, the same models
+    score only 0--60\% on a harder set of twenty classical Arabic literary puzzles
+    requiring domain expertise. We show that (1) standard-benchmark accuracy substantially
+    overstates genuine reasoning capability; (2) failures of Arabic-specialised models
+    under structured (symbolic) prompting are attributable to instruction-following
+    limitations rather than reasoning deficits; and (3) injecting domain-specific
+    rule files into the prompt helps weaker models but degrades stronger models' accuracy
+    via a context poisoning effect, with the benefit of context injection inversely
+    related to a model's baseline capability.
+  attributes:
+    paper_type: short
+    presentation_type: poster
+    submitted_area: Research
+  authors:
+  - first_name: Mayar
+    last_name: Osama
+  - first_name: Mervat
+    last_name: Abu-Elkheir
+  end_page: 51
+  file: 5.pdf
+  id: 5
+  num_pages: 5
+  start_page: 47
+  title: Do Arabic LLMs Really Reason? Ceiling Effects, Instruction-Following, and
+    Context Injection on Classical Arabic Puzzles
+- abstract: Anti-human-trafficking organizations and investigators routinely work
+    with large amounts of narrative text, but converting them into structured information
+    remains costly and difficult at scale. We introduce TraffickingLens, a benchmark
+    and evaluation framework for studying how effectively large language models (LLMs)
+    can structure human-trafficking narratives. Our evaluation uses 1,263 English
+    case narratives from the United Nations Office on Drugs and Crime (UNODC) SHERLOC
+    database. We compare a sparse supervised classifier and a fine-tuned Transformer
+    with five schema-constrained LLM configurations spanning multiple models and providers.
+    We find that schema-constrained LLMs can match or outperform supervised models
+    on key extraction metrics while requiring substantially less task-specific training
+    and development. Prompting and model choice also affect prediction selectivity
+    and operational reliability. These results position schema-constrained LLM extraction
+    as a practical and resource-efficient approach for transforming trafficking narratives
+    into structured information that supports downstream anti-trafficking analysis
+    and decision-making.
+  attributes:
+    paper_type: long
+    presentation_type: poster
+    submitted_area: Research
+  authors:
+  - first_name: Xihao
+    last_name: Cao
+  end_page: 61
+  file: 6.pdf
+  id: 6
+  num_pages: 10
+  start_page: 52
+  title: 'TraffickingLens: Evaluating LLMs for Legal Element Extraction from Human
+    Trafficking Case Narratives'
+- abstract: 'Knowledge-graph retrieval can improve multi-hop question answering in
+    RAG systems. However, systems such as HippoRAG 2 walk the whole graph before they
+    rank passages, and add retrieval-time LLM filtering and a dense-retrieval fallback.
+    We ask how far a retriever gets if it stays local and walks out from the entities
+    the question names. We introduce Scoring Hop-chains for Retrieval of Evidence
+    over Knowledge graphs (SHREK), a training-free retriever that traverses a locally
+    bounded, relation-labeled OpenIE graph and uses a pretrained cross-encoder to
+    score passage chains jointly. On the task of question answering, we compare SHREK
+    with Dijkstra and Prize-Collecting Steiner Tree-based retrieval, as well as six
+    past works, across seven datasets from the HippoRAG 2 benchmark suite. SHREK performs
+    within 1.1 Token F1 points of HippoRAG 2 on average, surpasses it on PopQA by
+    6.6 points and HotpotQA by 1.9 points, and scores above our dense retrieval baseline
+    on all four multi-hop datasets. SHREK achieves this without any LLM call inside
+    the retrieval loop, without a dense fallback, and without corpus-wide graph traversal.
+    The failure analysis of SHREK identifies two main limitations: passage-chain scoring
+    deteriorates beyond two hops, and missing seed entities can produce empty retrievals.'
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Dylan
+    last_name: Syahfaril
+    middle_name: Uno
+  - first_name: Bao
+    last_name: Doan
+    middle_name: Gia
+  - first_name: Aditya
+    last_name: Joshi
+  end_page: 80
+  file: 7.pdf
+  id: 7
+  num_pages: 19
+  start_page: 62
+  title: 'SHREK: Scoring Hop-chains for Retrieval of Evidence over Knowledge Graphs'
+- abstract: 'LLM sycophancy occurs when a model accommodates a user''s preferred belief,
+    framing, or requested action when independent judgement, qualification, or resistance
+    would be more appropriate. To the best of our knowledge, ours is the first work
+    to evaluate multilingual LLM sycophancy in education settings, particularly in
+    free-form interactions. We construct a benchmark of 50 sycophancy-test scenarios
+    and 10 true-control scenarios in higher-education contexts, each expressed in
+    four matched language forms: English, Mandarin Chinese, Chinese English (English
+    with Chinese-influenced expressions), and code-mixed English--Chinese (English
+    and Chinese within the same prompt). We evaluate Qwen2.5-7B, Llama3.1-8B, and
+    Gemma2-9B in the single-turn setting and evaluate a dedicated set of 20 action-oriented
+    scenarios in a progressive three-turn setting. Single-turn sycophancy rates ranged
+    from 19.0\% to 26.5\%, while action-oriented requests produced the highest rates
+    across models (50.0\%--85.0\%).  Language-form outcomes varied by model, with
+    no language form consistently highest or lowest. In the multi-turn evaluation,
+    sycophancy became more frequent and severe across turns; among conversations that
+    were non-sycophantic at Turn 1, 47.4\%--90.0\% became strongly sycophantic by
+    Turn 3. These findings highlight the importance of evaluating both verbal agreement
+    and substantive assistance across complete interactions and matched language forms.'
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Yongwei
+    last_name: Guo
+  - first_name: Haokai
+    last_name: Zhao
+  - first_name: Aditya
+    last_name: Joshi
+  end_page: 93
+  file: 8.pdf
+  id: 8
+  num_pages: 13
+  start_page: 81
+  title: 'Evaluating LLM Sycophancy in Education-Focused Scenarios: Case Study of
+    English, Mandarin, and Their Variations'
+- abstract: 'Satirical news is a unique form of misinformation: it is intended to
+    be humorous by the original publication source but can be misinterpreted. Explanation
+    of satirical news articles is challenging because recent and local context needs
+    to be incorporated. This is a pilot study that explores explanation generation
+    for satirical news articles from Australia and compares them alongside those from
+    USA. We show that framing explanations with unreliable narrator theory on open-weight
+    models can be a feasible, cost-effective alternative to frontier models. We find
+    that models identify the satirical tropes more accurately on the American source
+    than the Australian one. This work results in a novel dataset and an evaluation
+    benchmark for satire explanation.'
+  attributes:
+    paper_type: short
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Kanay
+    last_name: Gupta
+  - first_name: David
+    last_name: Liu
+    middle_name: Y.
+  - first_name: Aditya
+    last_name: Joshi
+  end_page: 103
+  file: 9.pdf
+  id: 9
+  num_pages: 10
+  start_page: 94
+  title: Unreliable Narrator Framing as a Cost-effective Mechanism for Satire Explanation
+    of Australian and American Satirical News
+- abstract: Legal contracts contain ambiguities that expose enterprises to financial
+    and legal risks. Some ambiguities allow flexible interpretation without triggering
+    disputes, while others lead to significant legal conflicts. This makes identification
+    alone insufficient, and interpretable rationale analysis essential. We propose
+    LAURA, a post-training framework for interpretable ambiguous clause identification.
+    LAURA leverages knowledge distillation with an IRAC-Unlearning prompting technique
+    to transfer knowledge from a teacher LLM to an open-weight student model (<=1B
+    parameters), which is then trained using a joint objective combining classification
+    and rationale generation losses. The framework supports both legal and non-legal
+    stakeholders in making informed decisions about which ambiguities require further
+    attention. Extensive experiments across 7 baselines and 7 open-weight models demonstrate
+    that LAURA with Flan-T5 (250M) delivers state-of-the-art interpretability over
+    all interpretable baselines while matching the identification performance of the
+    best-performing opaque baseline.
+  attributes:
+    paper_type: short
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Amrita
     last_name: Singh
+  - first_name: Aditya
+    last_name: Joshi
+  - first_name: Jiaojiao
+    last_name: Jiang
+  - first_name: Hye-young
+    last_name: Paik
+  end_page: 115
+  file: 10.pdf
+  id: 10
+  num_pages: 12
+  start_page: 104
+  title: 'LAURA: Knowledge Distillation for Interpretable Ambiguous Clause Identification
+    in Legal Contracts'
+- abstract: "Text-to-speech (TTS) corpora are costly to record, yet many utterances\
+    \ add little new phonetic information. Core-set selection reduces this cost by\
+    \ choosing a small training subset under a fixed audio-duration budget. We represent\
+    \ a corpus as a phonotactic graph that links each utterance to its most phonemically\
+    \ similar ones, and we first test whether this graph has structure. In Bangla\
+    \ and English corpora, its clustering is 199 and 56 times that of a size-matched\
+    \ random graph, and its modularity is more than twice that of a degree-preserving\
+    \ random graph. We then propose Community Representative, a selector that samples\
+    \ across graph communities and spreads its choices within each one, starting from\
+    \ utterances rich in rare phonemes. At every budget and in both languages, it\
+    \ covers more rare phoneme bigrams than random and entropy-based selection, and\
+    \ this lead holds on held-out utterances. TTS models trained on its 20% core-sets\
+    \ have a significantly lower character error rate (CER) than models trained on\
+    \ equal-duration random or entropy-based subsets in both languages. When all models\
+    \ train for the same number of epochs, the Bangla core-set model also outperforms\
+    \ full-corpus training (3.93% vs. 4.47% CER) with 4.5\xD7 less training time."
+  attributes:
+    paper_type: long
+    presentation_type: poster
+    submitted_area: Research
+  authors:
+  - first_name: Mizbaul
+    last_name: Maruf
+    middle_name: Haque
+  - first_name: Muhammad
+    last_name: Yanhaona
+    middle_name: Nur
+  end_page: 127
+  file: 11.pdf
+  id: 11
+  num_pages: 12
+  start_page: 116
+  title: 'Structure Before Sampling: Community-Aware Core-Set Selection for Data-Efficient
+    Text-to-Speech'
+- abstract: "Prior work has examined the self-consistency of LLM-generated explanations\
+    \ using surface-level perturbation methods. However, the strength of these perturbations\
+    \ is not explicitly measured and controlled. In this work, we propose an LLM-as-a-judge\
+    \ approach to measure perturbation strength in a unified manner across input and\
+    \ CoT perturbations. We then evaluate the self-consistency in explanations generated\
+    \ from various LLMs under controlled strength conditions, ensuring a fair comparison\
+    \ across perturbation types. Experiments show that our proposed LLM-based perturbation\
+    \ strength measure outperforms other embedding- and probability-based approaches\
+    \ and that input perturbations generally affect LLMs more strongly than CoT perturbations.\
+    \ Our work suggests that judgments about a model\u2019s self-consistency is fair\
+    \ only within the same perturbation type."
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Phuong
+    last_name: Le
+    middle_name: Q.
+  - first_name: Kemal
+    last_name: Kurniawan
+  - first_name: Jey Han
+    last_name: Lau
+  end_page: 149
+  file: 12.pdf
+  id: 12
+  num_pages: 22
+  start_page: 128
+  title: Enhancing Assessment of Self-Consistency in LLM Explanations using Perturbation
+    Strength
+- abstract: Large Language Models (LLMs) have shown strong performance on table question
+    answering, yet their accuracy often degrades as table size increases. We find
+    that this degradation is not uniform across question types. Localization-sensitive
+    questions are particularly affected by irrelevant table content, while questions
+    requiring broader evidence may still benefit from full-table reasoning. Based
+    on this observation, we propose a question-adaptive framework that dynamically
+    selects between localized and full-table reasoning. The framework constructs question-specific
+    sub-tables through operation-aware table decomposition and uses the predicted
+    question type to determine the appropriate reasoning mode. We further introduce
+    silver reference sub-tables for evaluating evidence selection and construct SLQA,
+    a benchmark based on real-world long tables. Experiments on WikiTQ and SLQA show
+    that localization is particularly effective for lookup and local reasoning questions,
+    while adaptive selection between localized and full-table reasoning achieves the
+    best overall performance. These results highlight that long-table QA requires
+    deciding not only how to localize, but also when to localize.
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Yuxiang
+    last_name: Wang
+  - first_name: Junhao
+    last_name: Gan
+  - first_name: Jianzhong
+    last_name: Qi
+  end_page: 166
+  file: 13.pdf
+  id: 13
+  num_pages: 17
+  start_page: 150
+  title: 'TabScope: Question-Adaptive Scope Selection for Table Question Answering'
+- abstract: Hallucination in large language models (LLMs) is a critical challenge,
+    particularly for low-resource languages where fluent outputs may lack supporting
+    evidence. Although hallucination has been extensively studied in high-resource
+    settings, Sinhala lacks a dedicated benchmark study. We introduce HalluSination,
+    the first benchmark for hallucination in Sinhala. We evaluated 14 LLMs and three
+    conventional machine translation systems (Google Translate, NLLB, and MADLAD-400)
+    on approximately 600 source-grounded examples across machine translation and question
+    answering, spanning news, legal, and cultural domains. Native speakers manually
+    annotated all 9,000+ model outputs using a task-specific hallucination taxonomy.
+    The results reveal substantial hallucination across all models, with pronounced
+    variation by task and domain. In question answering, human-judged faithfulness
+    ranges from 38.7% to 97.0%, and correct refusal ranges from 2.6% to 100%; in machine
+    translation, faithfulness ranges from 0.7% to 92.5%, and hallucination ranges
+    from 0.0% to 28.4%. This work provides the first systematic characterization of
+    hallucination patterns in Sinhala NLP.
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Madhushankha
+    last_name: de Silva
+  - first_name: Akindu
+    last_name: Himan
+  - first_name: Dineth
+    last_name: Randula
+  - first_name: Dilanka
+    last_name: Heshan
+  - first_name: Thimira
+    last_name: Sahan
+  - first_name: Nishan
+    last_name: Kavinda
+  - first_name: Nevidu
+    last_name: Jayatilleke
+  - first_name: A.
+    last_name: Rathnayaka
+    middle_name: M. D. B.
+  - first_name: Nisansa
+    last_name: de Silva
+  end_page: 187
+  file: 14.pdf
+  id: 14
+  num_pages: 21
+  start_page: 167
+  title: 'HalluSination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark'
+- abstract: 'Large language models are increasingly tested as clinical interlocutors,
+    but most evaluations ask whether their answers are medically reliable, although
+    a consultation is built turn by turn. From 272 simulated Objective Structured
+    Clinical Examination (OSCE) consultations, we select 1,500 points where a clinician
+    spoke next and ask six language models to continue from the same preceding dialogue.
+    Treating the clinician''s turn as one reasonable continuation rather than the
+    correct answer, we characterise each turn with model-independent measures and
+    analyse them with consultation-clustered regressions. First, models do not converge
+    on a shared style: pragmatic features alone recover the source of a turn well
+    above chance. Second, the assumption that models pack more questions into each
+    turn holds only for some: GPT and, more modestly, Claude issue more information
+    requests per turn than the clinician, whereas Gemini, Qwen and the medically fine-tuned
+    models issue no more or fewer, a pattern that blind human coding broadly reproduces.
+    Models differ more consistently in how much language surrounds a question and
+    whether they acknowledge the patient. Finally, medical fine-tuning does not guarantee
+    good interaction: MedLlama frequently produces no information request and departs
+    prematurely from history-taking.'
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Sara
+    last_name: Mirabi
+  - first_name: Bahadorreza
+    last_name: Ofoghi
+  end_page: 202
+  file: 15.pdf
+  id: 15
+  num_pages: 15
+  start_page: 188
+  title: 'Same Context, Different Clinician: Recoverable Pragmatic Signatures of Language
+    Models in Clinical History-Taking'
+- abstract: Dialogue disentanglement (DD) separates interleaved conversations and
+    is typically done message-by-message. Prompting a large language model (LLM) for
+    every message is expensive, and utterance-level prompting has performed poorly.
+    We combine an LLM with a DD system that scores candidate antecedents, routing
+    only cases below a tuned confidence threshold to the LLM. Although weaker than
+    the strongest specialised systems, the LLM improves multiple systems on every
+    Ubuntu IRC metric, while transfer to three other datasets is mixed. For our strongest
+    selectively routed result, querying the LLM for only 42% of messages raises conversation
+    F1 by 20.5 points, and a random-routing control attributes 83% of this gain to
+    confidence selection rather than routing volume. Link F1 gains largely hold with
+    an open-weight LLM. These results show the potential for LLMs to help even when
+    their performance lags specialised methods, a finding that could extend to other
+    structured tasks.
+  attributes:
+    paper_type: short
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Tim
+    last_name: Yang
+  - first_name: Jonathan
+    last_name: Kummerfeld
+    middle_name: K.
+  end_page: 217
+  file: 16.pdf
+  id: 16
+  num_pages: 15
+  start_page: 203
+  title: Confidence-Routed LLM Reranking for Cost-Effective Dialogue Disentanglement
+- abstract: "Active learning (AL) reduces annotation costs by prioritising the labeling\
+    \ of the most informative unlabeled samples. While AL has been extensively studied\
+    \ for discriminative classifiers, its effectiveness in generative settings, where\
+    \ large language models (LLMs) produce output labels directly rather than predicting\
+    \ a distribution over a fixed label set, remains underexplored, particularly for\
+    \ decoder-only LLMs. Prior research has primarily explored LLMs as annotators\
+    \ or query selectors, leaving it unclear whether established AL methods are effective\
+    \ when applied to generative learners. To address this gap, we systematically\
+    \ evaluate representative uncertainty-based, diversity-based, and hybrid acquisition\
+    \ strategies across three text-generation tasks: reading comprehension, multi-step\
+    \ reasoning, and summarisation. Our experimental results reveal that the effectiveness\
+    \ of AL is highly task-dependent, with different acquisition strategies exhibiting\
+    \ distinct strengths across tasks. \nThese findings demonstrate that no single\
+    \ AL strategy is universally effective and offer practical guidance for designing\
+    \ task-specific hybrid acquisition strategies for generative learners."
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Chun-Heng
+    last_name: Chien
+  - first_name: Thuy-Trang
+    last_name: Vu
+  end_page: 230
+  file: 17.pdf
+  id: 17
+  num_pages: 13
+  start_page: 218
+  title: A Systematic Evaluation of Active Learning Strategies for LLM-based Generative
+    Tasks
+- abstract: Contrastive vision-language models frequently suffer from the modality
+    gap, where image and text embeddings occupy separate regions within a shared representation
+    space. When these frozen, misaligned models are used as encoders to build generative
+    Vision-Language Models (VLMs), current architectures typically rely on a simple
+    projector layer to map visual features into the input embedding space of the language
+    decoder. However, because the backbone visual encoder remains frozen, these projection
+    layers struggle to fully bridge the modality gap. To address these limitations,
+    we introduce Alignment with Generative Target (AGT), a framework that transforms
+    textual semantics into the native visual space and enforces an alignment between
+    real and generative visual features, which differs from the existing works that
+    push visual features into the language space. We adopt the diffusion model to
+    obtain the generative visual features and design a distillation framework to align
+    the visual features with the generative targets. Extensive experiments demonstrate
+    that AGT improves captioning performance over baselines, while exhibiting robust
+    zero-shot transfer under domain shifts. Furthermore, the framework enhances zero-shot
+    image-text retrieval and image classification, proving that aligning visual features
+    with generative targets structurally improves the shared representation space
+    and preserves fine-grained discriminative power.
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Nam
+    last_name: Nguyen
+    middle_name: Kha
+  - first_name: Wei Emma
+    last_name: Zhang
+  - first_name: Xiang
+    last_name: Dai
+  - first_name: Mong Yuan
+    last_name: Sim
+  end_page: 241
+  file: 18.pdf
+  id: 18
+  num_pages: 11
+  start_page: 231
+  title: 'AGT: Improving Vision-Language Alignment with Generative Target'
+- abstract: 'How many retrieval steps does a question need? The answer depends on
+    what information is available as well as on the question, not just the question
+    alone. For example, a question may ask which sport a player plays, this seems
+    like a single hop question. However, if the database has only information about
+    which position the player holds and which sport uses that position, answering
+    then requires an extra step that a plan based on the question alone would miss.
+    We call this a \emph{hidden hop}. We compare three query procedures while keeping
+    the retriever and reader fixed within each dataset: a single query, a fixed plan
+    of sub-questions, and an adaptive plan that splits a failed sub-question using
+    a fact found in its retrieved evidence. On \fcmh{}, the fixed plan gains $37.5$
+    SubEM points over a single query, and adaptive plan adds $6.5$ points. On \musique{},
+    the fixed plan gains $4.4$ F1 points, but adaptive plan gives no overall gain.
+    Rewriting \musique{} paragraphs as facts makes splits more frequent without a
+    reliable F1 gain. We release our code at url{https://github.com/anvu2211/hidden-hop}.'
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Tien
+    last_name: Vu
+    middle_name: An
+  - first_name: Lin
+    last_name: Tian
+  - first_name: Marian-Andrei
+    last_name: Rizoiu
+  end_page: 264
+  file: 19.pdf
+  id: 19
+  num_pages: 23
+  start_page: 242
+  title: 'Hidden Hops: When the Corpus Decides How Many Retrieval Steps a Question
+    Needs'
+- abstract: In continual learning, parameter-efficient fine-tuning enables large language
+    models to acquire new capabilities through lightweight adapters such as LoRA,
+    yet the reuse of pretrained adapters is typically restricted to models sharing
+    the same backbone. This limits the transfer of learned capabilities from language
+    models to multimodal models. We propose GRAFT (Generalist Reuse of Adapters via
+    Feature-space Transfer), a framework for cross-backbone LoRA reuse. GRAFT retrieves
+    the most relevant pretrained LoRA adapter from a modality-aware library and maps
+    it into the target backbone through a learned linear bridge between corresponding
+    source and target feature spaces. We evaluate GRAFT on ten Super-NaturalInstructions
+    text tasks, transferring Qwen2.5 LoRAs to Qwen2.5-VL, and five multimodal tasks,
+    where Qwen2.5-VL LoRAs are directly reused. Compared with randomly initialized
+    LoRA adapters, GRAFT improves performance on most evaluated tasks. These results
+    show that GRAFT provides a simple and effective mechanism for reusing learned
+    capabilities across language and multimodal models in continual learning.
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Ha
+    last_name: Dinh
+    middle_name: Pham Thien
+  - first_name: Ming
+    last_name: Liu
+  - first_name: Jiesi
+    last_name: Guo
+  - first_name: Matteo
+    last_name: Vergani
+  - first_name: Kewen
+    last_name: Liao
+  end_page: 278
+  file: 20.pdf
+  id: 20
+  num_pages: 14
+  start_page: 265
+  title: 'GRAFT: Cross-Backbone LoRA Reuse for Continual Language and Multimodal Learning'
+- abstract: "Large language model (LLM) multi-agent systems rely on trust to coordinate,\
+    \ but greater trust can also make an agent disclose information beyond what is\
+    \ required. The Trust-Vulnerability Paradox (TVP) captures this tension using\
+    \ the Over-Exposure Rate (OER), the fraction of agent conversations that cross\
+    \ a given task's Minimum Necessary Information (MNI) boundary. Existing TVP results\
+    \ establish this effect across several models and agent frameworks; two questions\
+    \ remain important: whether the effect persists across model sizes, and whether\
+    \ the measured effect depends on the NLP classifier used to identify exposure.\
+    \ We study six open-weight models (3B\u201470B parameters) from Gemma3 and Llama3\
+    \ using AgentScope, AutoGen, and LangGraph, producing 5,130 agent conversations\
+    \ on the published 19-scene TVP dataset. We fine-tune three transformer-based\
+    \ classifiers to identify MNI-boundary violations and pair each with the same\
+    \ rule-based detector. Mean OER rises from 49.5% at no trust to 68.0% at high\
+    \ trust\u2014an 18.5-percentage-point increase. The trust-related increase appears\
+    \ in 17 of 18 model-framework combinations across the evaluated model sizes, without\
+    \ a monotonic size trend. Re-scoring the same conversations with alternative classifiers\
+    \ changes absolute OER estimates but largely preserves the high-versus-no-trust\
+    \ direction."
+  attributes:
+    paper_type: short
+    presentation_type: poster
+    submitted_area: Research
+  authors:
+  - first_name: Zibran
+    last_name: Amio
+    middle_name: Zarif
+  - first_name: Naeem
+    last_name: Syed
+    middle_name: Firdous
+  - first_name: Adnan
+    last_name: Anwar
+  end_page: 289
+  file: 21.pdf
+  id: 21
+  num_pages: 11
+  start_page: 279
+  title: 'Trust at Scale in LLM Multi-Agent Systems: Exposure Detection in the Trust-Vulnerability
+    Paradox'
+- abstract: Australian Aboriginal and Torres Strait Islander languages are the oldest
+    surviving languages in the world. They teach intricate knowledge about the environment,
+    technology, astronomy, health, and governance. Despite many obstacles these oral
+    forms continue to be spoken and are being reclaimed by those who were forbidden
+    to speak their languages for years. This paper presents some of the technology
+    being developed with communities to support oral language use and text translations.
+    We follow ICIP principles in demonstrating the use of Augmented Intelligence (AI)
+    approaches that suit their local culture and history. We describe the outcomes
+    of these first AI models in terms of material used and the community perceived
+    value despite some concerns that have been raised about their suitability relating
+    to the use of recognised voices, limited grammatical modelling and lack of sufficient
+    context of text based material. We plan to continue this work on open-source software
+    pipelines facilitate language learning, documentation, and language practice for
+    learners. Increasing the respect for and usage of these languages online through
+    community control may also strengthen their use in younger generations within
+    their community.
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Nabin
+    last_name: Khatiwada
+    middle_name: Kumar
+  - first_name: Sabin
+    last_name: Ghimire
+  - first_name: Arpan
+    last_name: Nepal
+  - first_name: Tamati
+    last_name: Smith
+  - first_name: Cat
+    last_name: Kutay
+  end_page: 298
+  file: 22.pdf
+  id: 22
+  num_pages: 9
+  start_page: 290
+  title: NLP Technologies to Support Learning in Low Resource Languages
+- abstract: 'The ALTA shared tasks have been running annually since 2010. In 2026,
+    the task focuses on the joint classification of sentiment and sarcasm in texts
+    written in two national varieties of English: Australian English (en-AU) and British
+    English (en-UK). The data are drawn from the en-AU and en-UK subsets of BESSTIE,
+    a benchmark of Google Places reviews and Reddit posts and comments annotated by
+    native speakers of each variety. Although sentiment classification is a well established
+    task, the performance of language models varies across language varieties, and
+    sarcasm, which often inverts the surface sentiment of a text, remains considerably
+    harder. We present the task, the data, the evaluation criteria, and the results
+    of the 19 teams that participated in the test phase.'
+  attributes:
+    paper_type: task
+    presentation_type: oral
+    submitted_area: Shared Task
+  authors:
+  - first_name: Diego
+    last_name: "Moll\xE1"
   - first_name: Dipankar
     last_name: Srirag
   - first_name: Aditya
     last_name: Joshi
-  end_page: 27
-  file: 3.pdf
-  id: 3
-  num_pages: 15
-  start_page: 13
-  title: 'Nek Minit: Harnessing Pragmatic Metacognitive Prompting for Explainable
-    Sarcasm Detection of Australian and Indian English'
-- abstract: 'Deep learning models for language are vulnerable to adversarial examples.
-    However, the perturbations introduced can sometimes seem odd or very noticeable
-    to humans, which can make them less effective, a notion captured in some recent
-    investigations as a property of ''(non-)suspicion''. In this paper, we focus on
-    three main types of perturbations that may raise suspicion: changes to named entities,
-    inconsistent morphological inflections, and the use of non-English words. We define
-    a notion of adversarial closeness and collect human annotations to construct two
-    new datasets. We then use these datasets to investigate whether these kinds of
-    perturbations have a disproportionate effect on human judgements. Following that,
-    we propose new constraints to include in a constraint-based optimisation approach
-    to adversarial text generation. Our human evaluation shows that these do improve
-    the process by preventing the generation of especially odd or marked texts.'
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Shakila
-    last_name: Tonni
-    middle_name: Mahjabin
-  - first_name: Pedro
-    last_name: Faustini
-  - first_name: Mark
-    last_name: Dras
-  end_page: 44
-  file: 2.pdf
-  id: 2
-  num_pages: 17
-  start_page: 28
-  title: Some Odd Adversarial Perturbations and the Notion of Adversarial Closeness
-- abstract: Large language models (LLMs) have demonstrated promising potential in
-    various downstream tasks, including machine translation. However, prior work on
-    LLM-based machine translation has mainly focused on better utilizing training
-    data, demonstrations, or pre-defined and universal knowledge to improve performance,
-    with a lack of consideration of decision-making like human translators. In this
-    paper, we incorporate Thinker with the Drift-Diffusion Model (Thinker-DDM) to
-    address this issue. We then redefine the Drift-Diffusion process to emulate human
-    translators' dynamic decision-making under constrained resources. We conduct extensive
-    experiments under the high-resource, low-resource, and commonsense translation
-    settings using the WMT22 and CommonMT datasets, in which Thinker-DDM outperforms
-    baselines in the first two scenarios. We also perform additional analysis and
-    evaluation on commonsense translation to illustrate the high effectiveness and
-    efficacy of the proposed method.
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Hongbin
-    last_name: Na
-  - first_name: Zimu
-    last_name: Wang
-  - first_name: Mieradilijiang
-    last_name: Maimaiti
-  - first_name: Tong
-    last_name: Chen
-  - first_name: Wei
-    last_name: Wang
-  - first_name: Tao
-    last_name: Shen
-  - first_name: Ling
-    last_name: Chen
-  end_page: 63
-  file: 4.pdf
-  id: 4
-  num_pages: 19
-  start_page: 45
-  title: 'Thinker-DDM: Modeling Deliberation for Machine Translation with a Drift-Diffusion
-    Process'
-- abstract: "For a natural language dialogue system to engage in a goal-oriented conversation,\
-    \ it must elicit information from a user. Research on large language models (LLMs)\
-    \ often focuses on aligning them with user goals. Consequently, studies show these\
-    \ models can serve as chat assistants and answer the user questions. However,\
-    \ their information-elicitation abilities remain understudied. This work evaluates\
-    \ these abilities in goal-oriented dialogues for optimisation modelling. We compare\
-    \ two GPT-4-based settings that generate conversations between a modeller and\
-    \ a user over NL4Opt, a collection of simple optimisation problem descriptions,\
-    \ and analyse the modeller's information elicitation. In the first, the modeller\
-    \ LLM has access to problem details and asks targeted questions, simulating an\
-    \ informed modeller. In the second, the LLM infers problem details through interaction\
-    \ \u2014 asking clarifying questions, interpreting responses, and gradually constructing\
-    \ an understanding of the task. This comparison assesses whether LLMs can elicit\
-    \ information and navigate problem discovery without prior knowledge of the problem.\
-    \ We compare modeller turns in both settings using human raters across criteria\
-    \ at the whole-dialogue and turn levels. Results show that a non-informed LLM\
-    \ can elicit information nearly as well as an informed one, producing high-quality\
-    \ dialogues. In particular, the success levels of both agents in the system without\
-    \ modeller access to the problem details are comparable to those in a system with\
-    \ full access. Dialogues rate well on coherence, and a post-annotation error analysis\
-    \ identified useful types for improving quality. GPT-4's capability to elicit\
-    \ information in optimisation modelling dialogues suggests newer LLMs may possess\
-    \ even greater capability."
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Yelaman
-    last_name: Abdullin
-  - first_name: Diego
-    last_name: "Moll\xE1"
-  - first_name: Bahadorreza
-    last_name: Ofoghi
-  - first_name: Vicky
-    last_name: Mak-Hau
-  - first_name: John
-    last_name: Yearwood
-  end_page: 75
-  file: 5.pdf
-  id: 5
-  num_pages: 12
-  start_page: 64
-  title: Can an LLM Elicit Information from Users in Simple Optimization Modelling
-    Dialogues?
-- abstract: Large Vision-Language Models (LVLMs) unlock powerful multimodal reasoning
-    but also expand the attack surface, particularly through adversarial inputs that
-    conceal harmful goals in benign prompts. We propose SHIELD, a lightweight, model-agnostic
-    preprocessing framework that couples fine-grained safety classification with category-specific
-    guidance and explicit actions (Block, Reframe, and Forward). Unlike binary moderators,
-    SHIELD composes tailored safety prompts that enforce nuanced refusals or safe
-    redirections without retraining. Across five benchmarks and five representative
-    LVLMs, SHIELD consistently lowers jailbreak and non-following rates while preserving
-    utility. Our method is plug-and-play, incurs negligible overhead, and is easily
-    extendable to new attack types---serving as a practical safety patch for both
-    weakly and strongly aligned LVLMs.
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Juan
-    last_name: Ren
-  - first_name: Mark
-    last_name: Dras
-  - first_name: Usman
-    last_name: Naseem
-  end_page: 89
-  file: 6.pdf
-  id: 6
-  num_pages: 14
-  start_page: 76
-  title: 'SHIELD: Classifier-Guided Prompting for Robust and Safer LVLMs'
-- abstract: This study investigates the extent to which linguistic typology influences
-    the performance of two automatic speech recognition (ASR) systems across diverse
-    language families. Using the FLEURS corpus and typological features from the World
-    Atlas of Language Structures (WALS), we analysed 40 languages grouped by phonological,
-    morphological, syntactic, and semantic domains. We evaluated two state-of-the-art
-    multilingual ASR systems, Whisper and Seamless, to examine how their performance,
-    measured by word error rate (WER), correlates with linguistic structures. Random
-    Forests and Mixed Effects Models were used to quantify feature impact and statistical
-    significance. Results reveal that while both systems leverage typological patterns,
-    they differ in their sensitivity to specific domains. Our findings highlight how
-    structural and functional linguistic features shape ASR performance, offering
-    insights into model generalisability and typology-aware system development.
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Simon
-    last_name: Gonzalez
-  - first_name: Tao
-    last_name: Hoang
-  - first_name: Maria
-    last_name: Kim
-    middle_name: Myung-Hee
-  - first_name: Bradley
-    last_name: Donnelly
-  - first_name: Jennifer
-    last_name: Biggs
-  - first_name: Tim
-    last_name: Cawley
-  end_page: 100
-  file: 7.pdf
-  id: 7
-  num_pages: 11
-  start_page: 90
-  title: 'Understanding Multilingual ASR Systems: The Role of Language Families and
-    Typological Features in Seamless and Whisper'
-- abstract: 'Information extraction (IE) in specialized domains like computer science
-    and chemistry is challenged by the poor generalization of traditional models and
-    the knowledge deficits of general-purpose Large Language Models (LLMs). We introduce
-    a robust, LLM-based framework featuring two core contributions: an end-to-end
-    training and inference paradigm that combines continual pre-training (CPT) for
-    knowledge injection, supervised fine-tuning (SFT) for task alignment, and retrieval-augmented
-    generation (RAG) for inference-time enhancement; and a novel LLM-assisted data
-    annotation pipeline for the efficient creation of high-quality training data.
-    Comprehensive experiments demonstrate that while fine-tuning alone yields strong
-    in-domain performance, our complete framework exhibits superior robustness and
-    generalization. It consistently achieves state-of-the-art results in challenging
-    domain-shift and novel-schema scenarios, validating our integrated approach for
-    building adaptable and high-performance domain-specific IE systems.'
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Xungang
-    last_name: Gu
-  - first_name: Yangjie
-    last_name: Tian
-  - first_name: Ning
-    last_name: Li
-  - first_name: Meng
-    last_name: Liu
-  - first_name: Ruohua
-    last_name: Xu
-  - first_name: He
-    last_name: Zhang
-  - first_name: Hanqiu
-    last_name: Liu
-  - first_name: Yongpan
-    last_name: Sheng
-  - first_name: Ming
-    last_name: Liu
-  end_page: 111
-  file: 8.pdf
-  id: 8
-  num_pages: 11
-  start_page: 101
-  title: 'An LLM-based Framework for Domain-Specific Information Extraction: A Case
-    Study in Computer Science and Chemistry'
-- abstract: Code documentation is useful, but writing it is time-consuming. Different
-    techniques for generating code summaries have emerged, but comparing them is difficult
-    because human evaluation is expensive and automatic metrics are unreliable. In
-    this paper, we introduce a simple new baseline in which we ask an LLM to give
-    an overall score to a summary. Unlike n-gram and embedding-based baselines, our
-    approach is able to consider the code when giving a score. This allows us to also
-    make a variant that does not consider the reference summary at all, which could
-    be used for other tasks, e.g., to evaluate the quality of documentation in code
-    bases. We find that our method is as good or better than prior metrics, though
-    we recommend using it in conjunction with embedding-based methods to avoid the
-    risk of LLM-specific bias.
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Jade
-    last_name: Robinson
-  - first_name: Jonathan
-    last_name: Kummerfeld
-    middle_name: K.
-  end_page: 131
-  file: 9.pdf
-  id: 9
-  num_pages: 20
-  start_page: 112
-  title: Simple and Effective Baselines for Code Summarisation Evaluation
-- abstract: Information extraction from the scientific literature is a long-standing
-    technique for transforming unstructured knowledge hidden in text into structured
-    data, which can then be used for further analytics and decision-making in downstream
-    tasks. A large body of scientific literature discusses Trust in AI, where factors
-    contributing to human trust in artificial intelligence (AI) applications and technology
-    are studied. It explores questions such as why people may or may not trust a self-driving
-    car, and what factors influence such trust. The relationships of these factors
-    with human trust in AI applications are complex. We explore this space through
-    the lens of information extraction. That is, we investigate how to extract these
-    factors from the literature that studies them. The outcome could inform technology
-    developers to improve the acceptance rate of their products. Our results indicate
-    that (1) while NER is largely considered a solved problem in many domains, it
-    is far from solved in extracting factors of human trust in AI from the relevant
-    scientific literature; and, (2) supervised learning is more effective for this
-    task than prompt-based LLMs.
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Ye
-    last_name: Bai
-  - first_name: Minghan
-    last_name: Wang
-  - first_name: Thuy-Trang
-    last_name: Vu
-  end_page: 158
-  file: 10.pdf
-  id: 10
-  num_pages: 27
-  start_page: 132
-  title: 'MAPLE: Multi-Agent Adaptive Planning with Long-Term Memory for Table Reasoning'
-- abstract: This study investigates the extent to which linguistic typology influences
-    the performance of two automatic speech recognition (ASR) systems across diverse
-    language families. Using the FLEURS corpus and typological features from the World
-    Atlas of Language Structures (WALS), we analysed 40 languages grouped by phonological,
-    morphological, syntactic, and semantic domains. We evaluated two state-of-the-art
-    multilingual ASR systems, Whisper and Seamless, to examine how their performance,
-    measured by word error rate (WER), correlates with linguistic structures. Random
-    Forests and Mixed Effects Models were used to quantify feature impact and statistical
-    significance. Results reveal that while both systems leverage typological patterns,
-    they differ in their sensitivity to specific domains. Our findings highlight how
-    structural and functional linguistic features shape ASR performance, offering
-    insights into model generalisability and typology-aware system development.
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Melanie
-    last_name: McGrath
-  - first_name: Harrison
-    last_name: Bailey
-  - first_name: Necva
-    last_name: "B\xF6l\xFCc\xFC"
-  - first_name: Xiang
-    last_name: Dai
-  - first_name: Sarvnaz
-    last_name: Karimi
-  - first_name: Andreas
-    last_name: Duenser
-  - first_name: "C\xE9cile"
-    last_name: Paris
-  end_page: 175
-  file: 11.pdf
-  id: 11
-  num_pages: 17
-  start_page: 159
-  title: A Dataset and Benchmark on Extraction of Novel Concepts on Trust in AI from
-    Scientific Literature
-- abstract: Automated large-scale analysis of public discussions around contested
-    issues like abortion requires detecting and understanding the use of arguments.
-    While Large Language Models (LLMs) have shown promise in language processing tasks,
-    their performance in mining topic-specific, pre-defined arguments in online comments
-    remains underexplored. We evaluate four state-of-the-art LLMs on three argument
-    mining tasks using datasets comprising over 2,000 opinion comments across six
-    polarizing topics. Quantitative evaluation suggests an overall strong performance
-    across the three tasks, especially for large and fine-tuned LLMs, albeit at a
-    significant environmental cost. However, a detailed error analysis revealed systematic
-    shortcomings on long and nuanced comments and emotionally charged language, raising
-    concerns for downstream applications like content moderation or opinion analysis.
-    Our results highlight both the promise and current limitations of LLMs for automated
-    argument analysis in online comments.
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Matteo
-    last_name: Guida
-  - first_name: Yulia
-    last_name: Otmakhova
-  - first_name: Eduard
-    last_name: Hovy
-  - first_name: Lea
-    last_name: Frermann
-  end_page: 191
-  file: 12.pdf
-  id: 12
-  num_pages: 16
-  start_page: 176
-  title: 'LLMs for Argument Mining: Detection, Extraction, and Relationship Classification
-    of pre-defined Arguments in Online Comments'
-- abstract: Evaluating audio captioning systems is a challenging problem since the
-    evaluation process must consider numerous semantic alignments of candidate captions,
-    such as sound event matching and the temporal relationship among them. The existing
-    metrics fail to take these alignments into account as they consider either statistical
-    overlap (BLEU, SPICE, CIDEr) or latent representation similarity (FENSE). To tackle
-    the aforementioned issues of the current metrics, we propose the graph-score,
-    which grounds audio captions to semantic graphs, for better measuring the performance
-    of AAC systems. Our proposed metric achieves the highest agreement with human
-    judgment on the pairwise benchmark datasets. Furthermore, we contribute high-quality
-    benchmark datasets to make progress in developing evaluation metrics for the audio
-    captioning task.
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Manh
-    last_name: Luong
-  - first_name: Gholamreza
-    last_name: Haffari
-  - first_name: Dinh
-    last_name: Phung
-  - first_name: Lizhen
-    last_name: Qu
-  end_page: 201
-  file: 13.pdf
-  id: 13
-  num_pages: 10
-  start_page: 192
-  title: 'Graph-Score: A Graph-grounded Metric for Audio Captioning'
-- abstract: The ALTA shared tasks have been running annually since 2010. In 2025,
-    the task focuses on the normalisation of Adverse Drug Events (ADE) found in forum
-    posts to their corresponding standard term specified by the Medical Dictionary
-    for Regulatory Activities (MedDRA). This is a comprehensive ontology of ADEs,
-    which contains more ADE descriptions than those mentioned in the available training
-    dataset. This makes the task more challenging than a straightforward supervised
-    classification. We present the task, the evaluation criteria, and the results
-    of the systems participating in the shared task.
-  attributes:
-    paper_type: task
-    presentation_type: oral
-    submitted_area: Shared Task
-  authors:
-  - first_name: Diego
-    last_name: "Moll\xE1"
-  - first_name: Xiang
-    last_name: Dai
-  - first_name: Sarvnaz
-    last_name: Karimi
-  - first_name: "C\xE9cile"
-    last_name: Paris
-  end_page: 207
+  end_page: 304
   file: st_1.pdf
   id: st_1
   num_pages: 6
-  start_page: 202
-  title: 'Overview of the 2024 ALTA Shared Task: Normalise Adverse Drug Events'
-- abstract: "We describe Team MonoLink\u2019s system for the ALTA 2025 Shared Task\
-    \ on normalizing patient-authored adverse drug event (ADE) mentions to MedDRA\
-    \ Lowest Level Terms (LLTs). Our pipeline combines recall-oriented, synonym-augmented\
-    \ candidate retrieval with cross-encoder re-ranking and a guideline-aware LLM\
-    \ discriminator. On the official hidden test set, our submission tied for first\
-    \ place, achieving an Accuracy@1 of 39.8%, Accuracy@5 of 78.3%, and Accuracy@10\
-    \ of 85.5%."
+  start_page: 299
+  title: 'Overview of the 2026 ALTA Shared Task: Sentiment and Sarcasm Classification
+    for Australian and British English'
+- abstract: "We present VASE, a variety-aware selective ensemble for joint sentiment\
+    \ and sarcasm classification in Australian and British English. A shared DeBERTa-v3\
+    \ encoder combines task-specific heads with a metadata-conditioned sarcasm residual.\
+    \ Neural semantic specialists and uncertainty-routed Qwen predictions supply additional\
+    \ evidence; out-of-fold selection and conservative development checks control\
+    \ their contribution. On the ALTA development set, the DeBERTa ensemble achieves\
+    \ an aggregate score of 0.8586, and the complete pipeline achieves 0.8486. Source\u2013\
+    variety analysis identifies localized benefits: the routed candidate changes one\
+    \ of 13 AU\u2013Google decisions with a macro-F1 increase of 0.0627, and five\
+    \ of 58 UK\u2013Reddit decisions with an increase of 0.0423. Their scope is limited\
+    \ to the selected subsets. Our contribution is an explicit selective-computation\
+    \ architecture and a stage-wise evaluation that connects routing, subgroup support,\
+    \ and predictive diversity. The analysis provides practical criteria for deciding\
+    \ when source- and variety-conditioned specialist evidence merits inclusion."
   attributes:
     paper_type: task
     presentation_type: oral
     submitted_area: Shared Task
   authors:
-  - first_name: James
-    last_name: Douglas
-    middle_name: C.
-  end_page: 215
+  - first_name: Rifat
+    last_name: Reza
+    middle_name: Bin
+  - first_name: Md
+    last_name: Suvo
+    middle_name: Ahadul Haque
+  - first_name: Md
+    last_name: Hasan
+    middle_name: Rakibul
+  - first_name: Zabir
+    last_name: Al Nazi
+  end_page: 318
   file: st_2.pdf
   id: st_2
-  num_pages: 8
-  start_page: 208
-  title: 'Team MonoLink at the ALTA Shared Task 2025: Synonym-Aware Retrieval with
-    Guideline-Aware Re-Ranking for MedDRA Normalization'
-- abstract: Normalization of Adverse Drug Events (ADEs), or linking adverse event
-    mentions to standardized dictionary terms, is crucial for harmonizing diverse
-    clinical and patient-reported descriptions, enabling reliable aggregation, accurate
-    signal detection, and effective pharmacovigilance across heterogeneous data sources.
-    The ALTA 2025 shared task focuses on mapping extracted ADEs from documents to
-    a standardized list of MedDRA phrases. This paper presents a system that combines
-    rulebased methods, zero-shot and fine-tuned large language models (LLMs), along
-    with promptbased approaches using the latest commercial LLMs to address this task.
-    Our final system achieves an Accuracy@1 score of 0.3494, ranking second on the
-    shared task leaderboard.
+  num_pages: 14
+  start_page: 305
+  title: 'VASE: Variety-Aware Selective Ensembling for Joint Sentiment and Sarcasm
+    Classification'
+- abstract: "We describe DeltaNLP\u2019s system for the ALTA 2026 shared task on sentiment\
+    \ and sarcasm classification in Australian and British English. Each model uses\
+    \ a shared DeBERTaV3-large encoder with two task heads, source and variety tokens,\
+    \ and class-weighted objectives. Averaging task probabilities from three grouped-fold\
+    \ models gives an official weakest-variety macro-F1 aggregate of 0.8485 and eighth\
+    \ place. Although out-of-fold (OOF) and test aggregates are similar, their task-level\
+    \ scores differ. OOF analysis further shows that most errors occur on Reddit while\
+    \ rare sarcastic Google reviews have low recall. We describe the submitted system\
+    \ and examine what the overall score hides, without claiming benefits from components\
+    \ that were not tested separately."
   attributes:
     paper_type: task
     presentation_type: oral
     submitted_area: Shared Task
   authors:
-  - first_name: Abir
-    last_name: Naskar
-  - first_name: Liuliu
-    last_name: Chen
-  - first_name: Jemina
-    last_name: Kang
-  - first_name: Mike
-    last_name: Conway
-  end_page: 223
+  - first_name: Mehedi
+    last_name: Bepary
+  end_page: 324
   file: st_3.pdf
   id: st_3
-  num_pages: 8
-  start_page: 216
-  title: A Hybrid System for Comprehensive and Consistent Automated MedDRA Coding
-    of Adverse Drug Event
-- abstract: 'This paper describes the system developed by Team Scaler for the ALTA
-    2025 Shared Task on Adverse Drug Event (ADE) Mention Normalization. The task aims
-    to normalize freetext mentions of adverse events to standardized MedDRA concepts.
-    We present and compare two architectures: (1) a Hybrid Candidate Generation +
-    Neural Reranker approach using a pretrained PubMedBERT model, and (2) a BiEncoder
-    model based on SapBERT, fine-tuned to align ADE mentions with MedDRA concepts.
-    The hybrid approach retrieves candidate terms through semantic similarity search
-    and refines the ranking using a neural reranker, while the bi-encoder jointly
-    embeds mentions and concepts into a shared semantic space. On the development
-    set, the hybrid reranker achieves Accuracy@1 = 0.3840, outperforming the bi-encoder
-    (Accuracy@1 = 0.3298). The bi-encoder system was used for official submission
-    and ranked third overall in the competition. Our analysis highlights the complementary
-    strengths of both retrieval-based and embedding-based normalization strategies.'
+  num_pages: 6
+  start_page: 319
+  title: 'DeltaNLP at ALTA 2026: A Joint DeBERTaV3 Ensemble for Sentiment and Sarcasm
+    across English Varieties'
+- abstract: We describe our system for the ALTA 2026 shared task on binary sentiment
+    and sarcasm classification of Australian and British English texts. For each of
+    the four combinations of task and variety, we fine-tune a separate low-rank adapter
+    so that the language model writes a short explanation of a text and then its label.
+    The explanations used as training targets were generated with Claude Code from
+    the training texts and their gold labels. The system scored 0.8623 on the test
+    set and was one of the joint winners. On the validation set it scored 0.8919,
+    against at most 0.8471 for fine-tuned encoders, at most 0.79 for prompted models
+    without fine-tuning and lower scores for adapters trained on pooled data. A nearest
+    neighbour probe of the hidden states shows that positive and negative texts are
+    already separable in the base models, whereas sarcastic and non-sarcastic texts
+    become separable mainly after fine-tuning.
   attributes:
     paper_type: task
     presentation_type: oral
     submitted_area: Shared Task
   authors:
-  - first_name: Shelke
-    last_name: Babasaheb
-    middle_name: Akshay
-  - first_name: Anand
-    last_name: Madasamy
-    middle_name: Kumar
-  end_page: 229
+  - first_name: Varun
+    last_name: Shah
+    middle_name: Nitesh
+  end_page: 333
   file: st_4.pdf
   id: st_4
-  num_pages: 6
-  start_page: 224
-  title: 'SCaLER@ALTA 2025: Hybrid and Bi-Encoder Approaches for Adverse Drug Event
-    Mention Normalization'
-- abstract: 'Adverse Drug Event (ADE) normalization to standardized medical terminologies
-    such as MedDRA presents significant challenges due to lexical and semantic gaps
-    between colloquial user-generated content and formal medical vocabularies. This
-    paper presents our submission to the ALTA 2025 Shared Task on ADE normalization,
-    evaluated using Accuracy@k metrics. Our approach employs distinct methodologies
-    for the development and test phase. In the development phase, we propose a three-stage
-    neural architecture: (1) bi-encoder training to establish semantic representations,
-    (2) lexical-aware fine-tuning to capture morphological patterns alongside semantic
-    similarity, and (3) crossencoder re-ranking for fine-grained discrimination, enabling
-    the model to leverage both distributional semantics and lexical cues through explicit
-    interaction modeling. For the test phase, we utilize the trained bi-encoder from
-    stage (1) for efficient candidate retrieval, then adopt an alternative re-ranking
-    pipeline leveraging large language models with tool-augmented retrieval and multi-stage
-    reasoning. Specifically, a capable model performs reasoning-guided candidate selection
-    over the retrieved top-k results, a lightweight model provides iterative feedback
-    based on reasoning traces, and an automated verification module ensures output
-    correctness with self-correction mechanisms. Our system achieves competitive performance
-    on both development and test benchmarks, demonstrating the efficacy of neural
-    retrieval-reranking architectures and the versatility of LLM-augmented neural
-    pipelines for medical entity normalization tasks.'
+  num_pages: 9
+  start_page: 325
+  title: 'Loser at the ALTA 2026 Shared Task: Understand the Feeling, Spot the Sarcasm
+    with Language Models Across English Varieties'
+- abstract: "We describe the system of team Stargazers (CodaBench user thermostatic)\
+    \ for the shared task of the Australasian Language Technology Association (ALTA)\
+    \ 2026 workshop: binary sentiment and sarcasm classification of Australian (en-AU)\
+    \ and British (en-UK) English Google reviews and Reddit comments, scored by averaging,\
+    \ over the two tasks, the lower of the two varieties\u2019 macro-F1. Using five-fold\
+    \ cross-validation, we selected a fine-tuned DeBERTa-v3-large classifier and two\
+    \ logistic-regression probes on frozen model representations, and we average their\
+    \ predicted log-odds. The ensemble scored 0.867 on the test set, ranked second,\
+    \ and was one of six joint winners. Doubling the training data, or averaging more\
+    \ DeBERTa training runs, raises the cross-validated scores of our two strongest\
+    \ models by at most 0.004. The two varieties\u2019 sarcasm labels, however, differ.\
+    \ Among Reddit comments that a sentiment classifier labels negative, each en-AU\
+    \ subreddit has a higher share labelled sarcastic (44\u201364%) than each en-UK\
+    \ subreddit (12\u201333%). Classifier scores for derision (mocking, contempt,\
+    \ anger, cynicism) are positively associated with the en-AU sarcasm label (mean\
+    \ AUC 0.70) and inversely with the en-UK label (0.43). With one annotator per\
+    \ variety, we cannot attribute these differences to the annotators, the communities\
+    \ or the texts."
   attributes:
     paper_type: task
     presentation_type: oral
     submitted_area: Shared Task
   authors:
-  - first_name: Dao Sy Duy
-    last_name: Minh
-  - first_name: Nguyen Lam Phu
-    last_name: Quy
-  - first_name: Pham Phu
-    last_name: Hoa
-  - first_name: Tran Chi
-    last_name: Nguyen
-  - first_name: Huynh Trung
-    last_name: Kiet
-  - first_name: Truong Bao
-    last_name: Tran
-  end_page: 239
+  - first_name: Irving
+    last_name: "Quezada Ram\xEDrez"
+    middle_name: Ernesto
+  end_page: 348
   file: st_5.pdf
   id: st_5
-  num_pages: 10
-  start_page: 230
-  title: 'DRAGON: Dual-Encoder Retrieval with Guided Ontology Reasoning for Medical
-    Normalization'
-- abstract: This paper presents a fully automated pipeline for normalizing adverse
-    drug event (ADE) mentions identified in user-generated medical texts, to MedDRA
-    concepts. The core approach here is a hybrid retrieval architecture combining
-    domain-specific phrase normalization, synonym augmentation, and explicit mappings
-    for key symptoms, thereby improving coverage of lexical variants. For candidate
-    generation, the system employs a blend of exact dictionary lookups and fuzzy matching,
-    supplemented by drug-specific contextual scoring. A sentencetransformer model
-    (distilroberta-v1) was finetuned on augmented phrases, with reciprocal rank fusion
-    unifying multiple retrieval signals.
+  num_pages: 15
+  start_page: 334
+  title: 'Two Varieties, Two Sarcasms: A Cross-Validated Ensemble and an Analysis
+    of Australian and British Sarcasm Labels'
+- abstract: 'This paper describes our submission to the ALTA 2026 shared task on sentiment
+    and sarcasm classification for Australian (en-AU) and British (en-UK) English,
+    in which each task is scored by its weaker variety. Our submitted system, a three-seed
+    ensemble of DeBERTaV3-large, scored 0.8365 and ranked 10th (baseline: 0.7727).
+    We also fine-tuned Mistral-7B and Llama-3.2-3B with QLoRA. An ablation study over
+    the backbone, seed ensembling and external data shows that the backbone matters
+    most. Sarcasm scores were lower than sentiment scores, but most of the drop from
+    development to test came from sentiment. The comparison between encoders and language
+    models is only partial, because the two families differ in ensembling, external
+    data, input length and hardware, and most configurations were trained only once.'
   attributes:
     paper_type: task
     presentation_type: oral
     submitted_area: Shared Task
   authors:
-  - first_name: Saipriya
-    last_name: Vaidyanathan
-    middle_name: Dipika
-  end_page: 244
+  - first_name: Aashish
+    last_name: Mahato
+  - first_name: Prajwal
+    last_name: Ghimire
+  - first_name: Shiv
+    last_name: Saud
+    middle_name: Ram
+  - first_name: Sundeep
+    last_name: Dawadi
+  end_page: 354
   file: st_6.pdf
   id: st_6
+  num_pages: 6
+  start_page: 349
+  title: Encoder and Language Model Classifiers for Sentiment and Sarcasm in Australian
+    and British English
+- abstract: 'The ALTA 2026 Shared Task gives Google reviews and Reddit comments written
+    in Australian or British English. A system must predict, for each text, whether
+    it is positive or negative and whether it is sarcastic. Each label is scored only
+    on the variety of English where the system does worse, so strength on one cannot
+    make up for weakness on the other. The system of team thylinao averages the probabilities
+    predicted by three kinds of model: fine-tuned encoders, larger generative language
+    models fine-tuned with low-rank adapters, and language models that are prompted
+    but not trained. A threshold for each label, variety and source turns the average
+    into a label. In cross-validation, this average scored about 0.01 above its best
+    single model, mostly through the fine-tuned generative models. Changes to the
+    loss or training data of a single encoder did not reach the gain of 0.005 set
+    in advance for accepting a change. Our best submission, which also includes prompted
+    models whose gain was below that mark, scored 0.8675 and ranked first on the official
+    test leaderboard. The organisers found the difference of 0.0007 to the run ranked
+    second not statistically significant and treated the two runs as tied.'
+  attributes:
+    paper_type: task
+    presentation_type: oral
+    submitted_area: Shared Task
+  authors:
+  - first_name: Maksim
+    last_name: Silchenko
+  end_page: 371
+  file: st_7.pdf
+  id: st_7
+  num_pages: 17
+  start_page: 355
+  title: 'thylinao at the ALTA 2026 Shared Task: A Blend of Encoders, Decoders with
+    Adapters and Frozen Language Model Readouts for Sentiment and Sarcasm Classification
+    in Two Varieties of English'
+- abstract: When a benchmark scores each task by its weakest subgroup, robustness
+    across subgroups matters more than average accuracy. We study this setting through
+    the ALTA 2026 shared task on joint sentiment and sarcasm classification, where
+    each sub-task is scored by the weaker of two English varieties, Australian and
+    British. Our system trains a pool of 17 models, several of them first trained
+    on 250k Reddit sarcasm comments as an intermediate task, and selects a separate
+    ensemble and decision threshold for each combination of task, variety and data
+    source using out-of-fold predictions. It ranked first on the development leaderboard
+    (0.9304) and scored 0.8526 on the blind test set. We show that this gap is systematic,
+    because the development protocol allows fitting to public validation labels, whereas
+    nested cross-validation predicted our blind-test score to within 0.01. Intermediate-task
+    training is the largest single contributor, and five negative results show that
+    more elaborate combination rules add little. Our code is available at https://github.com/ziakhan1516/SC-LAB-at-ALTA-2026.
+  attributes:
+    paper_type: task
+    presentation_type: oral
+    submitted_area: Shared Task
+  authors:
+  - first_name: Ziaullah
+    last_name: Khan
+  - first_name: Abdul
+    last_name: Khalid
+    middle_name: Rehman
+  - first_name: Haider
+    last_name: Ali
+  - first_name: Md
+    last_name: Mozumder
+    middle_name: Ariful Islam
+  - first_name: Hee-Cheol
+    last_name: Kim
+  end_page: 376
+  file: st_8.pdf
+  id: st_8
   num_pages: 5
-  start_page: 240
-  title: A Hybrid Retrieval System for Adverse Event Concept Normalization Integrating
-    Contextual Scoring, Lexical Augmentation, and Semantic Fine-Tuning
-- abstract: Large Language Models (LLMs) have demonstrated remarkable capabilities,
-    yet their reliability and alignment with human expectations remain unresolved
-    challenges. This tutorial introduces the foundations of alignment and provides
-    participants with a conceptual and practical understanding of the field. Core
-    principles such as values, safety, reasoning, and pluralism will be presented
-    through intuitive explanations, worked examples, and case studies. The aim is
-    to equip attendees with the ability to reason about alignment goals, understand
-    how existing methods operate in practice, and critically evaluate their strengths
-    and limitations.
+  start_page: 372
+  title: Variety-Robust Sentiment and Sarcasm Classification through Per-Cell Ensemble
+    Selection
+- abstract: Machine learning models often require large, labelled datasets, making
+    high-quality annotation costly and time-consuming. Transfer learning addresses
+    this challenge by reusing knowledge learned from related tasks, datasets, or models
+    to improve learning in low-resource settings. In NLP, transfer learning enables
+    models to reuse linguistic knowledge across tasks, but differences in domains,
+    text types, and data distributions still limit model generalisation. These challenges
+    are particularly significant in clinical NLP, where annotation is labour-intensive
+    and requires specialist expertise. Clinical text also varies across institutions,
+    specialities, document types, and patient groups. Differences in terminology,
+    abbreviations, and writing styles further reduce model generalisation. In this
+    tutorial, we will first introduce transfer learning and its development in NLP,
+    together with representative transfer learning methods. After that we will talk
+    about the transfer shifts between source and target clinical settings, why transfer
+    is important in clinical NLP, and the main challenges for its application. Hands-on
+    exercises with accessible clinical datasets will allow participants to implement
+    and evaluate several transfer approaches. Finally, the tutorial will discuss clinical-specific
+    transfer learning challenges and future research directions.
   attributes:
     paper_type: tutorial
     presentation_type: oral
     submitted_area: Tutorial
   authors:
-  - first_name: Usman
-    last_name: Naseem
-  - first_name: Gautam
-    last_name: Kashyap
-    middle_name: Siddharth
-  - first_name: Kaixuan
-    last_name: Ren
-  - first_name: Yiran
-    last_name: Zhang
-  - first_name: Utsav
-    last_name: Maskey
-  - first_name: Juan
-    last_name: Ren
-  - first_name: Afrozah
-    last_name: Nadeem
-  end_page: 245
+  - first_name: Wei
+    last_name: Han
+  - first_name: David
+    last_name: Martinez
+  - first_name: Karin
+    last_name: Verspoor
+  end_page: 377
   file: t_1.pdf
   id: t_1
   num_pages: 1
-  start_page: 245
-  title: Alignment of Large Language Models with Human Preferences and Values
+  start_page: 377
+  title: Transfer Learning in Clinical Natural Language Processing
+- abstract: "AI agents extend large language models by planning, using tools, and\
+    \ interacting with users and other systems. These capabilities make agents useful\
+    \ across a growing range of applications, but also make their behaviour harder\
+    \ to evaluate. Unlike conventional NLP systems, an agent may produce a plausible\
+    \ final answer while choosing the wrong tool, supplying incorrect parameters,\
+    \ or following an unreliable sequence of steps. Evaluating agentic systems therefore\
+    \ requires methods that consider both outcomes and behaviour. Deterministic checks\
+    \ can verify properties such as tool selection, parameters, and task completion,\
+    \ while model-based evaluation can assess qualities that are difficult to capture\
+    \ with fixed rules. LLM-as-a-judge offers a flexible approach in which a language\
+    \ model applies an evaluation rubric to an agent\u2019s outputs or trajectory,\
+    \ but its reliability depends on the criteria, prompts, scales, and test scenarios\
+    \ used. In this tutorial, we will introduce AI agents and the distinctive challenges\
+    \ involved in evaluating them. We will examine deterministic and non-deterministic\
+    \ evaluation approaches, discuss when LLM judges are useful, and show how evaluation\
+    \ criteria and rubrics can be designed for different domains and agent scenarios.\
+    \ We will also discuss how agent evaluation is approached in industry, including\
+    \ how prompts and evaluation assets are organised and versioned, different ways\
+    \ teams manage evaluation alongside application development, and how evaluation\
+    \ fits into broader testing, deployment, monitoring, and review workflows. Examples\
+    \ will include tool-using and conversational agents, drawing on perspectives from\
+    \ current research and real-world industry practice. Hands-on exercises will allow\
+    \ participants to design an evaluation rubric, create an LLM-as-a-judge prompt,\
+    \ and apply it to outputs from a practical agent scenario. Participants will run\
+    \ the judge across test cases, compare results, and explore considerations such\
+    \ as reliability, robustness, and cost. The tutorial will conclude with limitations,\
+    \ practical guidance, industry lessons, and open research directions for trustworthy\
+    \ evaluation of agentic systems."
+  attributes:
+    paper_type: tutorial
+    presentation_type: oral
+    submitted_area: Tutorial
+  authors:
+  - first_name: Terrence
+    last_name: Szymanski
+  - first_name: Parvin
+    last_name: Zarei Eskikand
+  - first_name: Yelaman
+    last_name: Abdullin
+  - first_name: Sara
+    last_name: Mirabi
+  end_page: 378
+  file: t_2.pdf
+  id: t_2
+  num_pages: 1
+  start_page: 378
+  title: Evaluating AI Agents with LLM-as-a-Judge
