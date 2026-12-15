@@ -147,6 +147,8 @@
   authors:
   - first_name: Mayar
     last_name: Osama
+  - first_name: Joody
+    last_name: Khattab
   - first_name: Mervat
     last_name: Abu-Elkheir
   file: 5.pdf
@@ -392,8 +394,7 @@
     last_name: Kavinda
   - first_name: Nevidu
     last_name: Jayatilleke
-  - first_name: A.
-    middle_name: M. D. B.
+  - first_name: Dasuni
     last_name: Rathnayaka
   - first_name: Nisansa
     last_name: de Silva
@@ -610,17 +611,15 @@
     presentation_type: oral
     submitted_area: Research
   authors:
+  - first_name: Cat
+    last_name: Kutay
+  - first_name: Tamati
+    last_name: Smith
   - first_name: Nabin
     middle_name: Kumar
     last_name: Khatiwada
   - first_name: Sabin
     last_name: Ghimire
-  - first_name: Arpan
-    last_name: Nepal
-  - first_name: Tamati
-    last_name: Smith
-  - first_name: Cat
-    last_name: Kutay
   file: 22.pdf
   id: 22
 
