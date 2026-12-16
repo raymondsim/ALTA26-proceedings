@@ -31,6 +31,485 @@
   start_page: 1
   title: 'Lius: Translation Model Based Instructional Linguistic Using Continual Instruction
     Tuning In Kupang Malay'
+- abstract: 'Current agentic workflows often suffer from knowledge silos, where insights
+    are localized to specific task-environment pairs and lost during transitions,
+    leading to inefficient learning. In this paper, we propose Cross-task Cross-environment
+    Knowledge Adaptation (CKA), a framework designed to bridge this gap. CKA selectively
+    stores high-quality causal hypotheses and employs a trio-mechanism for retrieval:
+    leveraging same-task memory, task-similar knowledge, and high-performing cross-environment
+    insights. To optimize the learning process, we introduce a curriculum learning
+    approach that reorders task exposure based on knowledge quality to guide the agent
+    from easier to more challenging environments. Our experiments on ScienceWorld
+    and ALFWorld demonstrate that CKA effectively fosters mutual reinforcement across
+    diverse environments, leading to substantial improvements in both success rates
+    and overall performance.'
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Dongwon
+    last_name: Ryu
+    middle_name: Kelvin
+  - first_name: Gholamreza
+    last_name: Haffari
+  - first_name: Meng
+    last_name: Fang
+  - first_name: Ehsan
+    last_name: Shareghi
+  end_page: 35
+  file: 4.pdf
+  id: 4
+  num_pages: 16
+  start_page: 20
+  title: Cross-task Cross-environment Knowledge Adaptation for Language Agents
+- abstract: Anti-human-trafficking organizations and investigators routinely work
+    with large amounts of narrative text, but converting them into structured information
+    remains costly and difficult at scale. We introduce TraffickingLens, a benchmark
+    and evaluation framework for studying how effectively large language models (LLMs)
+    can structure human-trafficking narratives. Our evaluation uses 1,263 English
+    case narratives from the United Nations Office on Drugs and Crime (UNODC) SHERLOC
+    database. We compare a sparse supervised classifier and a fine-tuned Transformer
+    with five schema-constrained LLM configurations spanning multiple models and providers.
+    We find that schema-constrained LLMs can match or outperform supervised models
+    on key extraction metrics while requiring substantially less task-specific training
+    and development. Prompting and model choice also affect prediction selectivity
+    and operational reliability. These results position schema-constrained LLM extraction
+    as a practical and resource-efficient approach for transforming trafficking narratives
+    into structured information that supports downstream anti-trafficking analysis
+    and decision-making.
+  attributes:
+    paper_type: long
+    presentation_type: poster
+    submitted_area: Research
+  authors:
+  - first_name: Xihao
+    last_name: Cao
+  end_page: 45
+  file: 6.pdf
+  id: 6
+  num_pages: 10
+  start_page: 36
+  title: 'TraffickingLens: Evaluating LLMs for Legal Element Extraction from Human
+    Trafficking Case Narratives'
+- abstract: 'Knowledge-graph retrieval can improve multi-hop question answering in
+    RAG systems. However, systems such as HippoRAG 2 walk the whole graph before they
+    rank passages, and add retrieval-time LLM filtering and a dense-retrieval fallback.
+    We ask how far a retriever gets if it stays local and walks out from the entities
+    the question names. We introduce Scoring Hop-chains for Retrieval of Evidence
+    over Knowledge graphs (SHREK), a training-free retriever that traverses a locally
+    bounded, relation-labeled OpenIE graph and uses a pretrained cross-encoder to
+    score passage chains jointly. On the task of question answering, we compare SHREK
+    with Dijkstra and Prize-Collecting Steiner Tree-based retrieval, as well as six
+    past works, across seven datasets from the HippoRAG 2 benchmark suite. SHREK performs
+    within 1.1 Token F1 points of HippoRAG 2 on average, surpasses it on PopQA by
+    6.6 points and HotpotQA by 1.9 points, and scores above our dense retrieval baseline
+    on all four multi-hop datasets. SHREK achieves this without any LLM call inside
+    the retrieval loop, without a dense fallback, and without corpus-wide graph traversal.
+    The failure analysis of SHREK identifies two main limitations: passage-chain scoring
+    deteriorates beyond two hops, and missing seed entities can produce empty retrievals.'
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Dylan
+    last_name: Syahfaril
+    middle_name: Uno
+  - first_name: Bao
+    last_name: Doan
+    middle_name: Gia
+  - first_name: Aditya
+    last_name: Joshi
+  end_page: 64
+  file: 7.pdf
+  id: 7
+  num_pages: 19
+  start_page: 46
+  title: 'SHREK: Scoring Hop-chains for Retrieval of Evidence over Knowledge Graphs'
+- abstract: 'LLM sycophancy occurs when a model accommodates a user''s preferred belief,
+    framing, or requested action when independent judgement, qualification, or resistance
+    would be more appropriate. To the best of our knowledge, ours is the first work
+    to evaluate multilingual LLM sycophancy in education settings, particularly in
+    free-form interactions. We construct a benchmark of 50 sycophancy-test scenarios
+    and 10 true-control scenarios in higher-education contexts, each expressed in
+    four matched language forms: English, Mandarin Chinese, Chinese English (English
+    with Chinese-influenced expressions), and code-mixed English--Chinese (English
+    and Chinese within the same prompt). We evaluate Qwen2.5-7B, Llama3.1-8B, and
+    Gemma2-9B in the single-turn setting and evaluate a dedicated set of 20 action-oriented
+    scenarios in a progressive three-turn setting. Single-turn sycophancy rates ranged
+    from 19.0\% to 26.5\%, while action-oriented requests produced the highest rates
+    across models (50.0\%--85.0\%).  Language-form outcomes varied by model, with
+    no language form consistently highest or lowest. In the multi-turn evaluation,
+    sycophancy became more frequent and severe across turns; among conversations that
+    were non-sycophantic at Turn 1, 47.4\%--90.0\% became strongly sycophantic by
+    Turn 3. These findings highlight the importance of evaluating both verbal agreement
+    and substantive assistance across complete interactions and matched language forms.'
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Yongwei
+    last_name: Guo
+  - first_name: Haokai
+    last_name: Zhao
+  - first_name: Aditya
+    last_name: Joshi
+  end_page: 77
+  file: 8.pdf
+  id: 8
+  num_pages: 13
+  start_page: 65
+  title: 'Evaluating LLM Sycophancy in Education-Focused Scenarios: Case Study of
+    English, Mandarin, and Their Variations'
+- abstract: "Text-to-speech (TTS) corpora are costly to record, yet many utterances\
+    \ add little new phonetic information. Core-set selection reduces this cost by\
+    \ choosing a small training subset under a fixed audio-duration budget. We represent\
+    \ a corpus as a phonotactic graph that links each utterance to its most phonemically\
+    \ similar ones, and we first test whether this graph has structure. In Bangla\
+    \ and English corpora, its clustering is 199 and 56 times that of a size-matched\
+    \ random graph, and its modularity is more than twice that of a degree-preserving\
+    \ random graph. We then propose Community Representative, a selector that samples\
+    \ across graph communities and spreads its choices within each one, starting from\
+    \ utterances rich in rare phonemes. At every budget and in both languages, it\
+    \ covers more rare phoneme bigrams than random and entropy-based selection, and\
+    \ this lead holds on held-out utterances. TTS models trained on its 20% core-sets\
+    \ have a significantly lower character error rate (CER) than models trained on\
+    \ equal-duration random or entropy-based subsets in both languages. When all models\
+    \ train for the same number of epochs, the Bangla core-set model also outperforms\
+    \ full-corpus training (3.93% vs. 4.47% CER) with 4.5\xD7 less training time."
+  attributes:
+    paper_type: long
+    presentation_type: poster
+    submitted_area: Research
+  authors:
+  - first_name: Mizbaul
+    last_name: Maruf
+    middle_name: Haque
+  - first_name: Muhammad
+    last_name: Yanhaona
+    middle_name: Nur
+  end_page: 89
+  file: 11.pdf
+  id: 11
+  num_pages: 12
+  start_page: 78
+  title: 'Structure Before Sampling: Community-Aware Core-Set Selection for Data-Efficient
+    Text-to-Speech'
+- abstract: "Prior work has examined the self-consistency of LLM-generated explanations\
+    \ using surface-level perturbation methods. However, the strength of these perturbations\
+    \ is not explicitly measured and controlled. In this work, we propose an LLM-as-a-judge\
+    \ approach to measure perturbation strength in a unified manner across input and\
+    \ CoT perturbations. We then evaluate the self-consistency in explanations generated\
+    \ from various LLMs under controlled strength conditions, ensuring a fair comparison\
+    \ across perturbation types. Experiments show that our proposed LLM-based perturbation\
+    \ strength measure outperforms other embedding- and probability-based approaches\
+    \ and that input perturbations generally affect LLMs more strongly than CoT perturbations.\
+    \ Our work suggests that judgments about a model\u2019s self-consistency is fair\
+    \ only within the same perturbation type."
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Phuong
+    last_name: Le
+    middle_name: Q.
+  - first_name: Kemal
+    last_name: Kurniawan
+  - first_name: Jey Han
+    last_name: Lau
+  end_page: 111
+  file: 12.pdf
+  id: 12
+  num_pages: 22
+  start_page: 90
+  title: Enhancing Assessment of Self-Consistency in LLM Explanations using Perturbation
+    Strength
+- abstract: Large Language Models (LLMs) have shown strong performance on table question
+    answering, yet their accuracy often degrades as table size increases. We find
+    that this degradation is not uniform across question types. Localization-sensitive
+    questions are particularly affected by irrelevant table content, while questions
+    requiring broader evidence may still benefit from full-table reasoning. Based
+    on this observation, we propose a question-adaptive framework that dynamically
+    selects between localized and full-table reasoning. The framework constructs question-specific
+    sub-tables through operation-aware table decomposition and uses the predicted
+    question type to determine the appropriate reasoning mode. We further introduce
+    silver reference sub-tables for evaluating evidence selection and construct SLQA,
+    a benchmark based on real-world long tables. Experiments on WikiTQ and SLQA show
+    that localization is particularly effective for lookup and local reasoning questions,
+    while adaptive selection between localized and full-table reasoning achieves the
+    best overall performance. These results highlight that long-table QA requires
+    deciding not only how to localize, but also when to localize.
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Yuxiang
+    last_name: Wang
+  - first_name: Junhao
+    last_name: Gan
+  - first_name: Jianzhong
+    last_name: Qi
+  end_page: 128
+  file: 13.pdf
+  id: 13
+  num_pages: 17
+  start_page: 112
+  title: 'TabScope: Question-Adaptive Scope Selection for Table Question Answering'
+- abstract: Hallucination in large language models (LLMs) is a critical challenge,
+    particularly for low-resource languages where fluent outputs may lack supporting
+    evidence. Although hallucination has been extensively studied in high-resource
+    settings, Sinhala lacks a dedicated benchmark study. We introduce HalluSination,
+    the first benchmark for hallucination in Sinhala. We evaluated 14 LLMs and three
+    conventional machine translation systems (Google Translate, NLLB, and MADLAD-400)
+    on approximately 600 source-grounded examples across machine translation and question
+    answering, spanning news, legal, and cultural domains. Native speakers manually
+    annotated all 9,000+ model outputs using a task-specific hallucination taxonomy.
+    The results reveal substantial hallucination across all models, with pronounced
+    variation by task and domain. In question answering, human-judged faithfulness
+    ranges from 38.7% to 97.0%, and correct refusal ranges from 2.6% to 100%; in machine
+    translation, faithfulness ranges from 0.7% to 92.5%, and hallucination ranges
+    from 0.0% to 28.4%. This work provides the first systematic characterization of
+    hallucination patterns in Sinhala NLP.
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Madhushankha
+    last_name: de Silva
+  - first_name: Akindu
+    last_name: Himan
+  - first_name: Dineth
+    last_name: Randula
+  - first_name: Dilanka
+    last_name: Heshan
+  - first_name: Thimira
+    last_name: Sahan
+  - first_name: Nishan
+    last_name: Kavinda
+  - first_name: Nevidu
+    last_name: Jayatilleke
+  - first_name: Dasuni
+    last_name: Rathnayaka
+  - first_name: Nisansa
+    last_name: de Silva
+  end_page: 149
+  file: 14.pdf
+  id: 14
+  num_pages: 21
+  start_page: 129
+  title: 'HalluSination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark'
+- abstract: 'Large language models are increasingly tested as clinical interlocutors,
+    but most evaluations ask whether their answers are medically reliable, although
+    a consultation is built turn by turn. From 272 simulated Objective Structured
+    Clinical Examination (OSCE) consultations, we select 1,500 points where a clinician
+    spoke next and ask six language models to continue from the same preceding dialogue.
+    Treating the clinician''s turn as one reasonable continuation rather than the
+    correct answer, we characterise each turn with model-independent measures and
+    analyse them with consultation-clustered regressions. First, models do not converge
+    on a shared style: pragmatic features alone recover the source of a turn well
+    above chance. Second, the assumption that models pack more questions into each
+    turn holds only for some: GPT and, more modestly, Claude issue more information
+    requests per turn than the clinician, whereas Gemini, Qwen and the medically fine-tuned
+    models issue no more or fewer, a pattern that blind human coding broadly reproduces.
+    Models differ more consistently in how much language surrounds a question and
+    whether they acknowledge the patient. Finally, medical fine-tuning does not guarantee
+    good interaction: MedLlama frequently produces no information request and departs
+    prematurely from history-taking.'
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Sara
+    last_name: Mirabi
+  - first_name: Bahadorreza
+    last_name: Ofoghi
+  end_page: 164
+  file: 15.pdf
+  id: 15
+  num_pages: 15
+  start_page: 150
+  title: 'Same Context, Different Clinician: Recoverable Pragmatic Signatures of Language
+    Models in Clinical History-Taking'
+- abstract: "Active learning (AL) reduces annotation costs by prioritising the labeling\
+    \ of the most informative unlabeled samples. While AL has been extensively studied\
+    \ for discriminative classifiers, its effectiveness in generative settings, where\
+    \ large language models (LLMs) produce output labels directly rather than predicting\
+    \ a distribution over a fixed label set, remains underexplored, particularly for\
+    \ decoder-only LLMs. Prior research has primarily explored LLMs as annotators\
+    \ or query selectors, leaving it unclear whether established AL methods are effective\
+    \ when applied to generative learners. To address this gap, we systematically\
+    \ evaluate representative uncertainty-based, diversity-based, and hybrid acquisition\
+    \ strategies across three text-generation tasks: reading comprehension, multi-step\
+    \ reasoning, and summarisation. Our experimental results reveal that the effectiveness\
+    \ of AL is highly task-dependent, with different acquisition strategies exhibiting\
+    \ distinct strengths across tasks. \nThese findings demonstrate that no single\
+    \ AL strategy is universally effective and offer practical guidance for designing\
+    \ task-specific hybrid acquisition strategies for generative learners."
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Chun-Heng
+    last_name: Chien
+  - first_name: Thuy-Trang
+    last_name: Vu
+  end_page: 177
+  file: 17.pdf
+  id: 17
+  num_pages: 13
+  start_page: 165
+  title: A Systematic Evaluation of Active Learning Strategies for LLM-based Generative
+    Tasks
+- abstract: Contrastive vision-language models frequently suffer from the modality
+    gap, where image and text embeddings occupy separate regions within a shared representation
+    space. When these frozen, misaligned models are used as encoders to build generative
+    Vision-Language Models (VLMs), current architectures typically rely on a simple
+    projector layer to map visual features into the input embedding space of the language
+    decoder. However, because the backbone visual encoder remains frozen, these projection
+    layers struggle to fully bridge the modality gap. To address these limitations,
+    we introduce Alignment with Generative Target (AGT), a framework that transforms
+    textual semantics into the native visual space and enforces an alignment between
+    real and generative visual features, which differs from the existing works that
+    push visual features into the language space. We adopt the diffusion model to
+    obtain the generative visual features and design a distillation framework to align
+    the visual features with the generative targets. Extensive experiments demonstrate
+    that AGT improves captioning performance over baselines, while exhibiting robust
+    zero-shot transfer under domain shifts. Furthermore, the framework enhances zero-shot
+    image-text retrieval and image classification, proving that aligning visual features
+    with generative targets structurally improves the shared representation space
+    and preserves fine-grained discriminative power.
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Nam
+    last_name: Nguyen
+    middle_name: Kha
+  - first_name: Wei Emma
+    last_name: Zhang
+  - first_name: Xiang
+    last_name: Dai
+  - first_name: Mong Yuan
+    last_name: Sim
+  end_page: 188
+  file: 18.pdf
+  id: 18
+  num_pages: 11
+  start_page: 178
+  title: 'AGT: Improving Vision-Language Alignment with Generative Target'
+- abstract: 'How many retrieval steps does a question need? The answer depends on
+    what information is available as well as on the question, not just the question
+    alone. For example, a question may ask which sport a player plays, this seems
+    like a single hop question. However, if the database has only information about
+    which position the player holds and which sport uses that position, answering
+    then requires an extra step that a plan based on the question alone would miss.
+    We call this a \emph{hidden hop}. We compare three query procedures while keeping
+    the retriever and reader fixed within each dataset: a single query, a fixed plan
+    of sub-questions, and an adaptive plan that splits a failed sub-question using
+    a fact found in its retrieved evidence. On \fcmh{}, the fixed plan gains $37.5$
+    SubEM points over a single query, and adaptive plan adds $6.5$ points. On \musique{},
+    the fixed plan gains $4.4$ F1 points, but adaptive plan gives no overall gain.
+    Rewriting \musique{} paragraphs as facts makes splits more frequent without a
+    reliable F1 gain. We release our code at url{https://github.com/anvu2211/hidden-hop}.'
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Tien
+    last_name: Vu
+    middle_name: An
+  - first_name: Lin
+    last_name: Tian
+  - first_name: Marian-Andrei
+    last_name: Rizoiu
+  end_page: 211
+  file: 19.pdf
+  id: 19
+  num_pages: 23
+  start_page: 189
+  title: 'Hidden Hops: When the Corpus Decides How Many Retrieval Steps a Question
+    Needs'
+- abstract: In continual learning, parameter-efficient fine-tuning enables large language
+    models to acquire new capabilities through lightweight adapters such as LoRA,
+    yet the reuse of pretrained adapters is typically restricted to models sharing
+    the same backbone. This limits the transfer of learned capabilities from language
+    models to multimodal models. We propose GRAFT (Generalist Reuse of Adapters via
+    Feature-space Transfer), a framework for cross-backbone LoRA reuse. GRAFT retrieves
+    the most relevant pretrained LoRA adapter from a modality-aware library and maps
+    it into the target backbone through a learned linear bridge between corresponding
+    source and target feature spaces. We evaluate GRAFT on ten Super-NaturalInstructions
+    text tasks, transferring Qwen2.5 LoRAs to Qwen2.5-VL, and five multimodal tasks,
+    where Qwen2.5-VL LoRAs are directly reused. Compared with randomly initialized
+    LoRA adapters, GRAFT improves performance on most evaluated tasks. These results
+    show that GRAFT provides a simple and effective mechanism for reusing learned
+    capabilities across language and multimodal models in continual learning.
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Ha
+    last_name: Dinh
+    middle_name: Pham Thien
+  - first_name: Ming
+    last_name: Liu
+  - first_name: Jiesi
+    last_name: Guo
+  - first_name: Matteo
+    last_name: Vergani
+  - first_name: Kewen
+    last_name: Liao
+  end_page: 225
+  file: 20.pdf
+  id: 20
+  num_pages: 14
+  start_page: 212
+  title: 'GRAFT: Cross-Backbone LoRA Reuse for Continual Language and Multimodal Learning'
+- abstract: Australian Aboriginal and Torres Strait Islander languages are the oldest
+    surviving languages in the world. They teach intricate knowledge about the environment,
+    technology, astronomy, health, and governance. Despite many obstacles these oral
+    forms continue to be spoken and are being reclaimed by those who were forbidden
+    to speak their languages for years. This paper presents some of the technology
+    being developed with communities to support oral language use and text translations.
+    We follow ICIP principles in demonstrating the use of Augmented Intelligence (AI)
+    approaches that suit their local culture and history. We describe the outcomes
+    of these first AI models in terms of material used and the community perceived
+    value despite some concerns that have been raised about their suitability relating
+    to the use of recognised voices, limited grammatical modelling and lack of sufficient
+    context of text based material. We plan to continue this work on open-source software
+    pipelines facilitate language learning, documentation, and language practice for
+    learners. Increasing the respect for and usage of these languages online through
+    community control may also strengthen their use in younger generations within
+    their community.
+  attributes:
+    paper_type: long
+    presentation_type: oral
+    submitted_area: Research
+  authors:
+  - first_name: Cat
+    last_name: Kutay
+  - first_name: Tamati
+    last_name: Smith
+  - first_name: Nabin
+    last_name: Khatiwada
+    middle_name: Kumar
+  - first_name: Sabin
+    last_name: Ghimire
+  end_page: 234
+  file: 22.pdf
+  id: 22
+  num_pages: 9
+  start_page: 226
+  title: NLP Technologies to Support Learning in Low Resource Languages
 - abstract: 'Resume screeners must infer job-relevant competence from resumes whose
 
     presentation can vary substantially in wording, structure, stylistic polish,
@@ -75,11 +554,11 @@
     last_name: Chen
   - first_name: Yang
     last_name: Xiao
-  end_page: 25
+  end_page: 240
   file: 2.pdf
   id: 2
   num_pages: 6
-  start_page: 20
+  start_page: 235
   title: Competence-Preserving Resume Perturbations Expose Presentation Sensitivity
     in LLM Screening
 - abstract: "De-identified r\xE9sum\xE9 screening assumes that redacting explicit\
@@ -107,45 +586,13 @@
     last_name: Chen
   - first_name: Yang
     last_name: Xiao
-  end_page: 30
+  end_page: 245
   file: 3.pdf
   id: 3
   num_pages: 5
-  start_page: 26
+  start_page: 241
   title: "Beyond the Name: Demographic Leakage in De-Identified R\xE9sum\xE9s and\
     \ Evaluation Artifacts in LLM Bias Audits"
-- abstract: 'Current agentic workflows often suffer from knowledge silos, where insights
-    are localized to specific task-environment pairs and lost during transitions,
-    leading to inefficient learning. In this paper, we propose Cross-task Cross-environment
-    Knowledge Adaptation (CKA), a framework designed to bridge this gap. CKA selectively
-    stores high-quality causal hypotheses and employs a trio-mechanism for retrieval:
-    leveraging same-task memory, task-similar knowledge, and high-performing cross-environment
-    insights. To optimize the learning process, we introduce a curriculum learning
-    approach that reorders task exposure based on knowledge quality to guide the agent
-    from easier to more challenging environments. Our experiments on ScienceWorld
-    and ALFWorld demonstrate that CKA effectively fosters mutual reinforcement across
-    diverse environments, leading to substantial improvements in both success rates
-    and overall performance.'
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Dongwon
-    last_name: Ryu
-    middle_name: Kelvin
-  - first_name: Gholamreza
-    last_name: Haffari
-  - first_name: Meng
-    last_name: Fang
-  - first_name: Ehsan
-    last_name: Shareghi
-  end_page: 46
-  file: 4.pdf
-  id: 4
-  num_pages: 16
-  start_page: 31
-  title: Cross-task Cross-environment Knowledge Adaptation for Language Agents
 - abstract: We evaluate five large language models -- three general-purpose multilingual
     models (GPT-4o mini, Qwen-2.5-7B-Instruct, LLaMA-3.1-8B-Instruct) and two Arabic-native/Arabic-first
     models (Jais-2-8B-Chat, ALLaM-7B-Instruct-preview) -- on Arabic logical reasoning
@@ -170,113 +617,13 @@
     last_name: Khattab
   - first_name: Mervat
     last_name: Abu-Elkheir
-  end_page: 51
+  end_page: 250
   file: 5.pdf
   id: 5
   num_pages: 5
-  start_page: 47
+  start_page: 246
   title: Do Arabic LLMs Really Reason? Ceiling Effects, Instruction-Following, and
     Context Injection on Classical Arabic Puzzles
-- abstract: Anti-human-trafficking organizations and investigators routinely work
-    with large amounts of narrative text, but converting them into structured information
-    remains costly and difficult at scale. We introduce TraffickingLens, a benchmark
-    and evaluation framework for studying how effectively large language models (LLMs)
-    can structure human-trafficking narratives. Our evaluation uses 1,263 English
-    case narratives from the United Nations Office on Drugs and Crime (UNODC) SHERLOC
-    database. We compare a sparse supervised classifier and a fine-tuned Transformer
-    with five schema-constrained LLM configurations spanning multiple models and providers.
-    We find that schema-constrained LLMs can match or outperform supervised models
-    on key extraction metrics while requiring substantially less task-specific training
-    and development. Prompting and model choice also affect prediction selectivity
-    and operational reliability. These results position schema-constrained LLM extraction
-    as a practical and resource-efficient approach for transforming trafficking narratives
-    into structured information that supports downstream anti-trafficking analysis
-    and decision-making.
-  attributes:
-    paper_type: long
-    presentation_type: poster
-    submitted_area: Research
-  authors:
-  - first_name: Xihao
-    last_name: Cao
-  end_page: 61
-  file: 6.pdf
-  id: 6
-  num_pages: 10
-  start_page: 52
-  title: 'TraffickingLens: Evaluating LLMs for Legal Element Extraction from Human
-    Trafficking Case Narratives'
-- abstract: 'Knowledge-graph retrieval can improve multi-hop question answering in
-    RAG systems. However, systems such as HippoRAG 2 walk the whole graph before they
-    rank passages, and add retrieval-time LLM filtering and a dense-retrieval fallback.
-    We ask how far a retriever gets if it stays local and walks out from the entities
-    the question names. We introduce Scoring Hop-chains for Retrieval of Evidence
-    over Knowledge graphs (SHREK), a training-free retriever that traverses a locally
-    bounded, relation-labeled OpenIE graph and uses a pretrained cross-encoder to
-    score passage chains jointly. On the task of question answering, we compare SHREK
-    with Dijkstra and Prize-Collecting Steiner Tree-based retrieval, as well as six
-    past works, across seven datasets from the HippoRAG 2 benchmark suite. SHREK performs
-    within 1.1 Token F1 points of HippoRAG 2 on average, surpasses it on PopQA by
-    6.6 points and HotpotQA by 1.9 points, and scores above our dense retrieval baseline
-    on all four multi-hop datasets. SHREK achieves this without any LLM call inside
-    the retrieval loop, without a dense fallback, and without corpus-wide graph traversal.
-    The failure analysis of SHREK identifies two main limitations: passage-chain scoring
-    deteriorates beyond two hops, and missing seed entities can produce empty retrievals.'
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Dylan
-    last_name: Syahfaril
-    middle_name: Uno
-  - first_name: Bao
-    last_name: Doan
-    middle_name: Gia
-  - first_name: Aditya
-    last_name: Joshi
-  end_page: 80
-  file: 7.pdf
-  id: 7
-  num_pages: 19
-  start_page: 62
-  title: 'SHREK: Scoring Hop-chains for Retrieval of Evidence over Knowledge Graphs'
-- abstract: 'LLM sycophancy occurs when a model accommodates a user''s preferred belief,
-    framing, or requested action when independent judgement, qualification, or resistance
-    would be more appropriate. To the best of our knowledge, ours is the first work
-    to evaluate multilingual LLM sycophancy in education settings, particularly in
-    free-form interactions. We construct a benchmark of 50 sycophancy-test scenarios
-    and 10 true-control scenarios in higher-education contexts, each expressed in
-    four matched language forms: English, Mandarin Chinese, Chinese English (English
-    with Chinese-influenced expressions), and code-mixed English--Chinese (English
-    and Chinese within the same prompt). We evaluate Qwen2.5-7B, Llama3.1-8B, and
-    Gemma2-9B in the single-turn setting and evaluate a dedicated set of 20 action-oriented
-    scenarios in a progressive three-turn setting. Single-turn sycophancy rates ranged
-    from 19.0\% to 26.5\%, while action-oriented requests produced the highest rates
-    across models (50.0\%--85.0\%).  Language-form outcomes varied by model, with
-    no language form consistently highest or lowest. In the multi-turn evaluation,
-    sycophancy became more frequent and severe across turns; among conversations that
-    were non-sycophantic at Turn 1, 47.4\%--90.0\% became strongly sycophantic by
-    Turn 3. These findings highlight the importance of evaluating both verbal agreement
-    and substantive assistance across complete interactions and matched language forms.'
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Yongwei
-    last_name: Guo
-  - first_name: Haokai
-    last_name: Zhao
-  - first_name: Aditya
-    last_name: Joshi
-  end_page: 93
-  file: 8.pdf
-  id: 8
-  num_pages: 13
-  start_page: 81
-  title: 'Evaluating LLM Sycophancy in Education-Focused Scenarios: Case Study of
-    English, Mandarin, and Their Variations'
 - abstract: 'Satirical news is a unique form of misinformation: it is intended to
     be humorous by the original publication source but can be misinterpreted. Explanation
     of satirical news articles is challenging because recent and local context needs
@@ -299,11 +646,11 @@
     middle_name: Y.
   - first_name: Aditya
     last_name: Joshi
-  end_page: 103
+  end_page: 260
   file: 9.pdf
   id: 9
   num_pages: 10
-  start_page: 94
+  start_page: 251
   title: Unreliable Narrator Framing as a Cost-effective Mechanism for Satire Explanation
     of Australian and American Satirical News
 - abstract: Legal contracts contain ambiguities that expose enterprises to financial
@@ -333,186 +680,13 @@
     last_name: Jiang
   - first_name: Hye-young
     last_name: Paik
-  end_page: 115
+  end_page: 272
   file: 10.pdf
   id: 10
   num_pages: 12
-  start_page: 104
+  start_page: 261
   title: 'LAURA: Knowledge Distillation for Interpretable Ambiguous Clause Identification
     in Legal Contracts'
-- abstract: "Text-to-speech (TTS) corpora are costly to record, yet many utterances\
-    \ add little new phonetic information. Core-set selection reduces this cost by\
-    \ choosing a small training subset under a fixed audio-duration budget. We represent\
-    \ a corpus as a phonotactic graph that links each utterance to its most phonemically\
-    \ similar ones, and we first test whether this graph has structure. In Bangla\
-    \ and English corpora, its clustering is 199 and 56 times that of a size-matched\
-    \ random graph, and its modularity is more than twice that of a degree-preserving\
-    \ random graph. We then propose Community Representative, a selector that samples\
-    \ across graph communities and spreads its choices within each one, starting from\
-    \ utterances rich in rare phonemes. At every budget and in both languages, it\
-    \ covers more rare phoneme bigrams than random and entropy-based selection, and\
-    \ this lead holds on held-out utterances. TTS models trained on its 20% core-sets\
-    \ have a significantly lower character error rate (CER) than models trained on\
-    \ equal-duration random or entropy-based subsets in both languages. When all models\
-    \ train for the same number of epochs, the Bangla core-set model also outperforms\
-    \ full-corpus training (3.93% vs. 4.47% CER) with 4.5\xD7 less training time."
-  attributes:
-    paper_type: long
-    presentation_type: poster
-    submitted_area: Research
-  authors:
-  - first_name: Mizbaul
-    last_name: Maruf
-    middle_name: Haque
-  - first_name: Muhammad
-    last_name: Yanhaona
-    middle_name: Nur
-  end_page: 127
-  file: 11.pdf
-  id: 11
-  num_pages: 12
-  start_page: 116
-  title: 'Structure Before Sampling: Community-Aware Core-Set Selection for Data-Efficient
-    Text-to-Speech'
-- abstract: "Prior work has examined the self-consistency of LLM-generated explanations\
-    \ using surface-level perturbation methods. However, the strength of these perturbations\
-    \ is not explicitly measured and controlled. In this work, we propose an LLM-as-a-judge\
-    \ approach to measure perturbation strength in a unified manner across input and\
-    \ CoT perturbations. We then evaluate the self-consistency in explanations generated\
-    \ from various LLMs under controlled strength conditions, ensuring a fair comparison\
-    \ across perturbation types. Experiments show that our proposed LLM-based perturbation\
-    \ strength measure outperforms other embedding- and probability-based approaches\
-    \ and that input perturbations generally affect LLMs more strongly than CoT perturbations.\
-    \ Our work suggests that judgments about a model\u2019s self-consistency is fair\
-    \ only within the same perturbation type."
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Phuong
-    last_name: Le
-    middle_name: Q.
-  - first_name: Kemal
-    last_name: Kurniawan
-  - first_name: Jey Han
-    last_name: Lau
-  end_page: 149
-  file: 12.pdf
-  id: 12
-  num_pages: 22
-  start_page: 128
-  title: Enhancing Assessment of Self-Consistency in LLM Explanations using Perturbation
-    Strength
-- abstract: Large Language Models (LLMs) have shown strong performance on table question
-    answering, yet their accuracy often degrades as table size increases. We find
-    that this degradation is not uniform across question types. Localization-sensitive
-    questions are particularly affected by irrelevant table content, while questions
-    requiring broader evidence may still benefit from full-table reasoning. Based
-    on this observation, we propose a question-adaptive framework that dynamically
-    selects between localized and full-table reasoning. The framework constructs question-specific
-    sub-tables through operation-aware table decomposition and uses the predicted
-    question type to determine the appropriate reasoning mode. We further introduce
-    silver reference sub-tables for evaluating evidence selection and construct SLQA,
-    a benchmark based on real-world long tables. Experiments on WikiTQ and SLQA show
-    that localization is particularly effective for lookup and local reasoning questions,
-    while adaptive selection between localized and full-table reasoning achieves the
-    best overall performance. These results highlight that long-table QA requires
-    deciding not only how to localize, but also when to localize.
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Yuxiang
-    last_name: Wang
-  - first_name: Junhao
-    last_name: Gan
-  - first_name: Jianzhong
-    last_name: Qi
-  end_page: 166
-  file: 13.pdf
-  id: 13
-  num_pages: 17
-  start_page: 150
-  title: 'TabScope: Question-Adaptive Scope Selection for Table Question Answering'
-- abstract: Hallucination in large language models (LLMs) is a critical challenge,
-    particularly for low-resource languages where fluent outputs may lack supporting
-    evidence. Although hallucination has been extensively studied in high-resource
-    settings, Sinhala lacks a dedicated benchmark study. We introduce HalluSination,
-    the first benchmark for hallucination in Sinhala. We evaluated 14 LLMs and three
-    conventional machine translation systems (Google Translate, NLLB, and MADLAD-400)
-    on approximately 600 source-grounded examples across machine translation and question
-    answering, spanning news, legal, and cultural domains. Native speakers manually
-    annotated all 9,000+ model outputs using a task-specific hallucination taxonomy.
-    The results reveal substantial hallucination across all models, with pronounced
-    variation by task and domain. In question answering, human-judged faithfulness
-    ranges from 38.7% to 97.0%, and correct refusal ranges from 2.6% to 100%; in machine
-    translation, faithfulness ranges from 0.7% to 92.5%, and hallucination ranges
-    from 0.0% to 28.4%. This work provides the first systematic characterization of
-    hallucination patterns in Sinhala NLP.
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Madhushankha
-    last_name: de Silva
-  - first_name: Akindu
-    last_name: Himan
-  - first_name: Dineth
-    last_name: Randula
-  - first_name: Dilanka
-    last_name: Heshan
-  - first_name: Thimira
-    last_name: Sahan
-  - first_name: Nishan
-    last_name: Kavinda
-  - first_name: Nevidu
-    last_name: Jayatilleke
-  - first_name: Dasuni
-    last_name: Rathnayaka
-  - first_name: Nisansa
-    last_name: de Silva
-  end_page: 187
-  file: 14.pdf
-  id: 14
-  num_pages: 21
-  start_page: 167
-  title: 'HalluSination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark'
-- abstract: 'Large language models are increasingly tested as clinical interlocutors,
-    but most evaluations ask whether their answers are medically reliable, although
-    a consultation is built turn by turn. From 272 simulated Objective Structured
-    Clinical Examination (OSCE) consultations, we select 1,500 points where a clinician
-    spoke next and ask six language models to continue from the same preceding dialogue.
-    Treating the clinician''s turn as one reasonable continuation rather than the
-    correct answer, we characterise each turn with model-independent measures and
-    analyse them with consultation-clustered regressions. First, models do not converge
-    on a shared style: pragmatic features alone recover the source of a turn well
-    above chance. Second, the assumption that models pack more questions into each
-    turn holds only for some: GPT and, more modestly, Claude issue more information
-    requests per turn than the clinician, whereas Gemini, Qwen and the medically fine-tuned
-    models issue no more or fewer, a pattern that blind human coding broadly reproduces.
-    Models differ more consistently in how much language surrounds a question and
-    whether they acknowledge the patient. Finally, medical fine-tuning does not guarantee
-    good interaction: MedLlama frequently produces no information request and departs
-    prematurely from history-taking.'
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Sara
-    last_name: Mirabi
-  - first_name: Bahadorreza
-    last_name: Ofoghi
-  end_page: 202
-  file: 15.pdf
-  id: 15
-  num_pages: 15
-  start_page: 188
-  title: 'Same Context, Different Clinician: Recoverable Pragmatic Signatures of Language
-    Models in Clinical History-Taking'
 - abstract: Dialogue disentanglement (DD) separates interleaved conversations and
     is typically done message-by-message. Prompting a large language model (LLM) for
     every message is expensive, and utterance-level prompting has performed poorly.
@@ -536,150 +710,12 @@
   - first_name: Jonathan
     last_name: Kummerfeld
     middle_name: K.
-  end_page: 217
+  end_page: 287
   file: 16.pdf
   id: 16
   num_pages: 15
-  start_page: 203
+  start_page: 273
   title: Confidence-Routed LLM Reranking for Cost-Effective Dialogue Disentanglement
-- abstract: "Active learning (AL) reduces annotation costs by prioritising the labeling\
-    \ of the most informative unlabeled samples. While AL has been extensively studied\
-    \ for discriminative classifiers, its effectiveness in generative settings, where\
-    \ large language models (LLMs) produce output labels directly rather than predicting\
-    \ a distribution over a fixed label set, remains underexplored, particularly for\
-    \ decoder-only LLMs. Prior research has primarily explored LLMs as annotators\
-    \ or query selectors, leaving it unclear whether established AL methods are effective\
-    \ when applied to generative learners. To address this gap, we systematically\
-    \ evaluate representative uncertainty-based, diversity-based, and hybrid acquisition\
-    \ strategies across three text-generation tasks: reading comprehension, multi-step\
-    \ reasoning, and summarisation. Our experimental results reveal that the effectiveness\
-    \ of AL is highly task-dependent, with different acquisition strategies exhibiting\
-    \ distinct strengths across tasks. \nThese findings demonstrate that no single\
-    \ AL strategy is universally effective and offer practical guidance for designing\
-    \ task-specific hybrid acquisition strategies for generative learners."
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Chun-Heng
-    last_name: Chien
-  - first_name: Thuy-Trang
-    last_name: Vu
-  end_page: 230
-  file: 17.pdf
-  id: 17
-  num_pages: 13
-  start_page: 218
-  title: A Systematic Evaluation of Active Learning Strategies for LLM-based Generative
-    Tasks
-- abstract: Contrastive vision-language models frequently suffer from the modality
-    gap, where image and text embeddings occupy separate regions within a shared representation
-    space. When these frozen, misaligned models are used as encoders to build generative
-    Vision-Language Models (VLMs), current architectures typically rely on a simple
-    projector layer to map visual features into the input embedding space of the language
-    decoder. However, because the backbone visual encoder remains frozen, these projection
-    layers struggle to fully bridge the modality gap. To address these limitations,
-    we introduce Alignment with Generative Target (AGT), a framework that transforms
-    textual semantics into the native visual space and enforces an alignment between
-    real and generative visual features, which differs from the existing works that
-    push visual features into the language space. We adopt the diffusion model to
-    obtain the generative visual features and design a distillation framework to align
-    the visual features with the generative targets. Extensive experiments demonstrate
-    that AGT improves captioning performance over baselines, while exhibiting robust
-    zero-shot transfer under domain shifts. Furthermore, the framework enhances zero-shot
-    image-text retrieval and image classification, proving that aligning visual features
-    with generative targets structurally improves the shared representation space
-    and preserves fine-grained discriminative power.
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Nam
-    last_name: Nguyen
-    middle_name: Kha
-  - first_name: Wei Emma
-    last_name: Zhang
-  - first_name: Xiang
-    last_name: Dai
-  - first_name: Mong Yuan
-    last_name: Sim
-  end_page: 241
-  file: 18.pdf
-  id: 18
-  num_pages: 11
-  start_page: 231
-  title: 'AGT: Improving Vision-Language Alignment with Generative Target'
-- abstract: 'How many retrieval steps does a question need? The answer depends on
-    what information is available as well as on the question, not just the question
-    alone. For example, a question may ask which sport a player plays, this seems
-    like a single hop question. However, if the database has only information about
-    which position the player holds and which sport uses that position, answering
-    then requires an extra step that a plan based on the question alone would miss.
-    We call this a \emph{hidden hop}. We compare three query procedures while keeping
-    the retriever and reader fixed within each dataset: a single query, a fixed plan
-    of sub-questions, and an adaptive plan that splits a failed sub-question using
-    a fact found in its retrieved evidence. On \fcmh{}, the fixed plan gains $37.5$
-    SubEM points over a single query, and adaptive plan adds $6.5$ points. On \musique{},
-    the fixed plan gains $4.4$ F1 points, but adaptive plan gives no overall gain.
-    Rewriting \musique{} paragraphs as facts makes splits more frequent without a
-    reliable F1 gain. We release our code at url{https://github.com/anvu2211/hidden-hop}.'
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Tien
-    last_name: Vu
-    middle_name: An
-  - first_name: Lin
-    last_name: Tian
-  - first_name: Marian-Andrei
-    last_name: Rizoiu
-  end_page: 264
-  file: 19.pdf
-  id: 19
-  num_pages: 23
-  start_page: 242
-  title: 'Hidden Hops: When the Corpus Decides How Many Retrieval Steps a Question
-    Needs'
-- abstract: In continual learning, parameter-efficient fine-tuning enables large language
-    models to acquire new capabilities through lightweight adapters such as LoRA,
-    yet the reuse of pretrained adapters is typically restricted to models sharing
-    the same backbone. This limits the transfer of learned capabilities from language
-    models to multimodal models. We propose GRAFT (Generalist Reuse of Adapters via
-    Feature-space Transfer), a framework for cross-backbone LoRA reuse. GRAFT retrieves
-    the most relevant pretrained LoRA adapter from a modality-aware library and maps
-    it into the target backbone through a learned linear bridge between corresponding
-    source and target feature spaces. We evaluate GRAFT on ten Super-NaturalInstructions
-    text tasks, transferring Qwen2.5 LoRAs to Qwen2.5-VL, and five multimodal tasks,
-    where Qwen2.5-VL LoRAs are directly reused. Compared with randomly initialized
-    LoRA adapters, GRAFT improves performance on most evaluated tasks. These results
-    show that GRAFT provides a simple and effective mechanism for reusing learned
-    capabilities across language and multimodal models in continual learning.
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Ha
-    last_name: Dinh
-    middle_name: Pham Thien
-  - first_name: Ming
-    last_name: Liu
-  - first_name: Jiesi
-    last_name: Guo
-  - first_name: Matteo
-    last_name: Vergani
-  - first_name: Kewen
-    last_name: Liao
-  end_page: 278
-  file: 20.pdf
-  id: 20
-  num_pages: 14
-  start_page: 265
-  title: 'GRAFT: Cross-Backbone LoRA Reuse for Continual Language and Multimodal Learning'
 - abstract: "Large language model (LLM) multi-agent systems rely on trust to coordinate,\
     \ but greater trust can also make an agent disclose information beyond what is\
     \ required. The Trust-Vulnerability Paradox (TVP) captures this tension using\
@@ -711,49 +747,13 @@
     middle_name: Firdous
   - first_name: Adnan
     last_name: Anwar
-  end_page: 289
+  end_page: 298
   file: 21.pdf
   id: 21
   num_pages: 11
-  start_page: 279
+  start_page: 288
   title: 'Trust at Scale in LLM Multi-Agent Systems: Exposure Detection in the Trust-Vulnerability
     Paradox'
-- abstract: Australian Aboriginal and Torres Strait Islander languages are the oldest
-    surviving languages in the world. They teach intricate knowledge about the environment,
-    technology, astronomy, health, and governance. Despite many obstacles these oral
-    forms continue to be spoken and are being reclaimed by those who were forbidden
-    to speak their languages for years. This paper presents some of the technology
-    being developed with communities to support oral language use and text translations.
-    We follow ICIP principles in demonstrating the use of Augmented Intelligence (AI)
-    approaches that suit their local culture and history. We describe the outcomes
-    of these first AI models in terms of material used and the community perceived
-    value despite some concerns that have been raised about their suitability relating
-    to the use of recognised voices, limited grammatical modelling and lack of sufficient
-    context of text based material. We plan to continue this work on open-source software
-    pipelines facilitate language learning, documentation, and language practice for
-    learners. Increasing the respect for and usage of these languages online through
-    community control may also strengthen their use in younger generations within
-    their community.
-  attributes:
-    paper_type: long
-    presentation_type: oral
-    submitted_area: Research
-  authors:
-  - first_name: Cat
-    last_name: Kutay
-  - first_name: Tamati
-    last_name: Smith
-  - first_name: Nabin
-    last_name: Khatiwada
-    middle_name: Kumar
-  - first_name: Sabin
-    last_name: Ghimire
-  end_page: 298
-  file: 22.pdf
-  id: 22
-  num_pages: 9
-  start_page: 290
-  title: NLP Technologies to Support Learning in Low Resource Languages
 - abstract: 'The ALTA shared tasks have been running annually since 2010. In 2026,
     the task focuses on the joint classification of sentiment and sarcasm in texts
     written in two national varieties of English: Australian English (en-AU) and British

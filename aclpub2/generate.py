@@ -319,6 +319,17 @@ def process_papers(papers, root: Path):
     """
     if papers is None:
         return None, None, None
+
+    # The proceedings group papers by type rather than by submission ID. Python's
+    # sort is stable, so the YAML order is retained within each paper type.
+    paper_type_order = {"long": 0, "short": 1, "task": 2, "tutorial": 3}
+    papers.sort(
+        key=lambda paper: paper_type_order.get(
+            paper.get("attributes", {}).get("paper_type"),
+            len(paper_type_order),
+        )
+    )
+
     page = 1
     id_to_paper = {}
     author_to_pages = defaultdict(list)
