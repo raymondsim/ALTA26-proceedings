@@ -501,9 +501,10 @@
     last_name: Smith
   - first_name: Nabin
     last_name: Khatiwada
-    middle_name: Kumar
   - first_name: Sabin
     last_name: Ghimire
+  - first_name: Arpan
+    last_name: Nepal
   end_page: 234
   file: 22.pdf
   id: 22

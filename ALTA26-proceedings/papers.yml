@@ -616,10 +616,11 @@
   - first_name: Tamati
     last_name: Smith
   - first_name: Nabin
-    middle_name: Kumar
     last_name: Khatiwada
   - first_name: Sabin
     last_name: Ghimire
+  - first_name: Arpan
+    last_name: Nepal
   file: 22.pdf
   id: 22
 
